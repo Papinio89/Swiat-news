@@ -1,9 +1,57 @@
 {
   "date": "28 listopada 2026",
-  "time": "07:45",
-  "timestamp": "2026-11-28_07:45",
-  "count": 76,
+  "time": "16:01",
+  "timestamp": "2026-11-28_16:01",
+  "count": 74,
   "items": [
+    {
+      "title": "Nowa inicjatywa Karola Nawrockiego. Rusza nabór do Akademii Prezydenckiej",
+      "snippet": "Rusza nabór do Akademii Prezydenckiej - wynika z komunikatu kancelarii Karola Nawrockiego. To program dla młodych Polaków, aktywnie zaangażowanych lub gotowych do zaangażowania w życie społeczne, naukowe, kulturalne lub sportowe, gotowych rozwijać kompetencje liderów, przyszłych elit i kadr Rzeczypospolitej Polskiej. Termin składania zgłoszeń ubiega już wkrótce.",
+      "link": "https://www.polsatnews.pl/wiadomosc/2026-11-28/nowa-inicjatywa-karola-nawrockiego-rusza-nabor-do-akademii-prezydenckiej/",
+      "source_name": "Polsat News",
+      "lang": "pl",
+      "title_pl": "Nowa inicjatywa Karola Nawrockiego. Rusza nabór do Akademii Prezydenckiej"
+    },
+    {
+      "title": "Spór ws. Puszczy Białowieskiej. Protest przeciw utworzeniu rezerwatu",
+      "snippet": "- Nie dla rezerwatu! - krzyczało kilkudziesięciu mieszkańców Podlasia, którzy zebrali się w Hajnówce, aby zaprotestować przeciw utworzeniu takiego obszaru na terenie Puszczy Białowieskiej. Celem inicjatywy jest ochrona ostatniego nizinnego lasu pierwotnego w Europie. Jednak zdaniem protestujących projekt jest doświadczeniem na żywym organizmie i nie uwzględnia interesów wszystkich stron.",
+      "link": "https://www.polsatnews.pl/wiadomosc/2026-11-28/spor-ws-puszczy-bialowieskiej-protest-przeciw-utworzeniu-rezerwatu/",
+      "source_name": "Polsat News",
+      "lang": "pl",
+      "title_pl": "Spór ws. Puszczy Białowieskiej. Protest przeciw utworzeniu rezerwatu"
+    },
+    {
+      "title": "Siarczysty mróz i zamiecie śnieżne. IMGW ostrzega cztery województwa",
+      "snippet": "Zamiecie śnieżne i nawet minus 17 stopni Celsjusza - z taką prognozą muszą się liczyć mieszkańcy południowej części kraju. IMGW wydał ostrzeżenia dla województwa podkarpackiego, małopolskiego, śląskiego i dolnośląskiego.",
+      "link": "https://www.polsatnews.pl/wiadomosc/2026-11-28/siarczysty-mroz-i-zamiecie-sniezne-imgw-ostrzega-cztery-wojewodztwa/",
+      "source_name": "Polsat News",
+      "lang": "pl",
+      "title_pl": "Siarczysty mróz i zamiecie śnieżne. IMGW ostrzega cztery województwa"
+    },
+    {
+      "title": "Spróbują obalić weto prezydenta. Polsat News: Chodzi o ustawę podatkową",
+      "snippet": "Będzie próba odrzucenia prezydenckiego weta dotyczącego ustawy m.in. o progach podatkowych oraz podatku CIT - przekazał Polsat News rzecznik rządu Adam Szłapka. Na razie nie jest jeszcze pewne, kiedy Sejm będzie miał szansę głosować w sprawie decyzji Karola Nawrockiego.",
+      "link": "https://www.polsatnews.pl/wiadomosc/2026-11-28/sprobuja-obalic-weto-prezydenta-chodzi-o-ustawe-podatkowa/",
+      "source_name": "Polsat News",
+      "lang": "pl",
+      "title_pl": "Spróbują obalić weto prezydenta. Polsat News: Chodzi o ustawę podatkową"
+    },
+    {
+      "title": "Oburzenie w programie Gozdyry. \"Nie jestem panem, jestem posłem\"",
+      "snippet": "W piątkowej Debacie Gozdyry Michał Szczerba oburzył się, gdy Michał Urbaniak z Konfederacji zwrócił się do niego per pan. Zdaniem europosła z ramienia Koalicji Obywatelskiej był to wyraz braku szacunku do jego wyborców. Sprawa wzajemnego nazewnictwa rozpaliła emocje polityków.",
+      "link": "https://www.polsatnews.pl/wiadomosc/2026-11-28/oburzenie-w-programie-gozdyry-nie-jestem-panem-jestem-poslem/",
+      "source_name": "Polsat News",
+      "lang": "pl",
+      "title_pl": "Oburzenie w programie Gozdyry. \"Nie jestem panem, jestem posłem\""
+    },
+    {
+      "title": "Rozwój Plus na listach z PiS? Polacy podzieleni w nowym sondażu",
+      "snippet": "Ponad jedna trzecia respondentów uważa, że formacja Mateusza Morawieckiego wystartuje w wyborach do Sejmu na jednych listach z Prawem i Sprawiedliwością - wynika z sondażu SW Research dla Onetu. Tymczasem blisko 40 proc. ankietowanych wyklucza opcję zjednoczenia obozu byłego premiera z partią Jarosława Kaczyńskiego.",
+      "link": "https://www.polsatnews.pl/wiadomosc/2026-11-28/rozwoj-plus-do-wyborow-razem-z-pis-polacy-zabrali-glos-nowy-sondaz/",
+      "source_name": "Polsat News",
+      "lang": "pl",
+      "title_pl": "Rozwój Plus na listach z PiS? Polacy podzieleni w nowym sondażu"
+    },
     {
       "title": "Kaczyński grzmi po oświadczeniu prokuratury. \"Tylko ktoś całkowicie naiwny\"",
       "snippet": "Donald Tusk i jego ludzie wybierają jedną, mocno wątpliwą opinię i w dodatku wybiórczo ją przedstawiają... pod tezę, że to nie Putin, a polscy piloci są odpowiedzialni za katastrofę - napisał Jarosław Kaczyński. Prezes PiS odniósł się do piątkowego oświadczenia Prokuratury Krajowej, która przekazała, że przyczyną katastrofy smoleńskiej była seria błędów podczas podejścia do lądowania.",
@@ -29,52 +77,20 @@
       "title_pl": "Tragedia w Zachodniopomorskiem. Nie żyje 14-miesięczne dziecko"
     },
     {
-      "title": "Wojciech Konończuk w \"Najważniejszych pytaniach\" [OGLĄDAJ]",
-      "snippet": "Wojciech Konończuk, dyrektor Ośrodka Studiów Wschodnich, gości w piątkowym wydaniu Najważniejszych pytań. Rozmowę prowadzą Przemysław Szubartowicz i Karolina Olejak. Transmisja od godz. 18:00 w Polsat News, polsatnews.pl i Interii.",
-      "link": "https://www.polsatnews.pl/wiadomosc/2026-11-27/wojciech-kononczuk-w-najwazniejszych-pytaniach-ogladaj-od-g-18/",
+      "title": "Człowiek Putina korzysta ze sztucznej inteligencji w negocjacjach. \"To ważne narzędzie\"",
+      "snippet": "Specjalny wysłannik Władimira Putina Kirył Dmitrijew przyznał, że korzysta ze sztucznej inteligencji, gdy przygotowuje się do negocjacji w sprawie zakończenia wojny w Ukrainie oraz opracowuje projekty umów dyplomatycznych. Jak mówił przedstawiciel Rosji, zwraca się do AI z pytaniem, co zrobić, by jego propozycje lepiej odzwierciedlały stanowisko Kremla. - To bardzo ważne narzędzie - stwierdził.",
+      "link": "https://www.polsatnews.pl/wiadomosc/2026-11-28/czlowiek-putina-korzysta-ze-sztucznej-inteligencji-w-negocjacjach-to-wazne-narzedzie/",
       "source_name": "Polsat News",
       "lang": "pl",
-      "title_pl": "Wojciech Konończuk w \"Najważniejszych pytaniach\" [OGLĄDAJ]"
+      "title_pl": "Człowiek Putina korzysta ze sztucznej inteligencji w negocjacjach. \"To ważne narzędzie\""
     },
     {
-      "title": "Samopodpalenie w centrum Warszawy. Prokuratura wszczęła śledztwo",
-      "snippet": "Prokuratura wszczęła postępowanie w sprawie samopodpalenia 22-latka między Ministerstwem Kultury, a Pałacem Prezydenckim w Warszawie. Jak przekazał rzecznik Prokuratury Okręgowej w Warszawie prok. Piotr Antoni Skiba, śledztwo jest prowadzone w kierunku doprowadzenia do targnięcia się obywatela Ukrainy na własne życie.",
-      "link": "https://www.polsatnews.pl/wiadomosc/2026-11-27/samopodpalenie-w-centrum-warszawy-prokuratura-wszczela-sledztwo/",
+      "title": "Mieszkańcy bez prądu, chaos na lotniskach. USA walczą ze skutkami żywiołu",
+      "snippet": "W następstwie gwałtownych burz Stany Zjednoczone zmagają się z setkami tysięcy awarii prądu oraz poważnymi utrudnieniami w ruchu lotniczym. Najwięcej szkód odnotowano w Pensylwanii. Prezydent Donald Trump rozważa wysłanie pomocy federalnej do części kraju najbardziej dotkniętych skutkami nawałnic.",
+      "link": "https://www.polsatnews.pl/wiadomosc/2026-11-28/mieszkancy-bez-pradu-chaos-na-lotniskach-usa-walcza-ze-skutkami-zywiolu/",
       "source_name": "Polsat News",
       "lang": "pl",
-      "title_pl": "Samopodpalenie w centrum Warszawy. Prokuratura wszczęła śledztwo"
-    },
-    {
-      "title": "Resort reaguje na weto. Wskazano na profilaktykę i zdrowie Polaków",
-      "snippet": "MZ krytykuje weto prezydenta Karola Nawrockiego ws. nowelizacji opłaty cukrowej. Według resortu brak podwyżek oznacza stratę 1,3 mld zł rocznie dla NFZ, które miały wspierać profilaktykę i leczenie pacjentów. Prezydent argumentował, że przepisy uderzyłyby w konsumentów, producentów i małe sklepy.",
-      "link": "https://www.polsatnews.pl/wiadomosc/2026-11-27/resort-reaguje-na-weto-wskazano-na-profilaktyke-i-leczenie-polakow/",
-      "source_name": "Polsat News",
-      "lang": "pl",
-      "title_pl": "Resort reaguje na weto. Wskazano na profilaktykę i zdrowie Polaków"
-    },
-    {
-      "title": "\"Szkodnik\", \"wstyd\" vs \"świetna decyzja\". Fala komentarzy po wecie prezydenta",
-      "snippet": "Weto Karola Nawrockiego wobec reformy podatkowej wywołało falę komentarzy wśród polityków. Przedstawiciele rządu zarzucają prezydentowi pozbawienie milionów Polaków możliwości płacenia niższych podatków. Z kolei politycy PiS i Konfederacji chwalą jego decyzję, wskazując na planowane podwyżki dla przedsiębiorców.",
-      "link": "https://www.polsatnews.pl/wiadomosc/2026-11-27/szkodnik-wstyd-vs-swietna-decyzja-fala-komentarzy-po-wecie-prezydenta/",
-      "source_name": "Polsat News",
-      "lang": "pl",
-      "title_pl": "\"Szkodnik\", \"wstyd\" vs \"świetna decyzja\". Fala komentarzy po wecie prezydenta"
-    },
-    {
-      "title": "Prezydent podjął decyzje w sprawie ustaw. Dwa weta",
-      "snippet": "Prezydent Karol Nawrocki podpisał trzy ustawy i zawetował dwie kolejne. Jego podpis uzyskały przepisy dotyczące ulg podatkowych, fundacji rodzinnych oraz przemysłu energochłonnego. Prezydent odmówił natomiast podpisania ustawy o opłacie cukrowej oraz nowelizacji zakładającej zmiany w progach podatkowych PIT i podwyżkę CIT dla największych firm.",
-      "link": "https://www.polsatnews.pl/wiadomosc/2026-11-27/prezydent-podjal-decyzje-w-sprawie-ustaw-dwa-weta/",
-      "source_name": "Polsat News",
-      "lang": "pl",
-      "title_pl": "Prezydent podjął decyzje w sprawie ustaw. Dwa weta"
-    },
-    {
-      "title": "Macierewicz zabrał głos ws. katastrofy smoleńskiej. Sceny w Prokuraturze Krajowej",
-      "snippet": "Antoni Macierewicz był obecny na konferencji ws. przyczyn katastrofy smoleńskiej. Po wysłuchaniu rzecznika Prokuratury Krajowej Przemysława Nowaka próbował kwestionować wyniki przedstawionego raportu. Prokurator mu jednak przerwał i wyszedł z sali. Gdy Macierewicz zwrócił się do dziennikarzy, rozpoczął kłótnię z jednym z nich. - Nie był pan w Smoleńsku - usłyszał polityk PiS.",
-      "link": "https://www.polsatnews.pl/wiadomosc/2026-11-27/macierewicz-zabral-glos-ws-katastrofy-smolenskiej-sceny-w-prokuraturze-krajowej/",
-      "source_name": "Polsat News",
-      "lang": "pl",
-      "title_pl": "Macierewicz zabrał głos ws. katastrofy smoleńskiej. Sceny w Prokuraturze Krajowej"
+      "title_pl": "Mieszkańcy bez prądu, chaos na lotniskach. USA walczą ze skutkami żywiołu"
     },
     {
       "title": "Słowa Wołodymyra Zełenskiego wywołały oburzenie. Doszło do pilnej rozmowy",
@@ -117,156 +133,148 @@
       "title_pl": "Tajne siły Władimira Putina. Rosja traci elitarnych żołnierzy"
     },
     {
-      "title": "Rosja buduje własnego Starlinka. \"Zagrożenie dla całego świata\"",
-      "snippet": "Opracowywany przez Rosję system satelitarny, odpowiednik Starlinka, byłby zagrożeniem dla całego świata - ostrzegł w rozmowie z dziennikiem Times gen. Wadym Skibicki, zastępca szefa ukraińskiego wywiadu wojskowego (HUR). Chodzi o system Rasswiet, mający stanowić alternatywę dla rozwiązania oferowanego przez Elona Muska.",
-      "link": "https://www.polsatnews.pl/wiadomosc/2026-11-27/rosja-buduje-wlasnego-starlinka-zagrozenie-dla-calego-swiata/",
+      "title": "Mieszkańców bloków czekają zmiany. Ważny termin upływa z końcem roku",
+      "snippet": "Do końca roku zarządcy bloków muszą zamontować liczniki ciepła i ciepłej wody ze zdalnym odczytem. Przy okazji warto sprawdzić, jak liczony jest rachunek za ogrzewanie, bo nawet zerowy odczyt nie oznacza zerowej opłaty.",
+      "link": "https://www.polsatnews.pl/wiadomosc/2026-11-28/mieszkancow-blokow-czekaja-zmiany-wazny-termin-uplywa-z-koncem-roku/",
       "source_name": "Polsat News",
       "lang": "pl",
-      "title_pl": "Rosja buduje własnego Starlinka. \"Zagrożenie dla całego świata\""
+      "title_pl": "Mieszkańców bloków czekają zmiany. Ważny termin upływa z końcem roku"
     },
     {
-      "title": "\"Mógłbym powiedzieć: 'Nie lubię cię'\". Donald Trump wyjaśnił ws. Putina",
-      "snippet": "Donald Trump odniósł się do światowej krytyki za nazwanie Władimira Putina swoim przyjacielem. - Mógłbym przyjść i powiedzieć: Nie lubię cię - stwierdził i dodał, że jedynie utrudniłoby to negocjacje. - Chcemy zawrzeć porozumienie, chcemy powstrzymać Kreml - podkreślił prezydent USA.",
-      "link": "https://www.polsatnews.pl/wiadomosc/2026-11-27/moglbym-przyjsc-i-powiedziec-nie-lubie-cie-trump-tlumaczy-sie-z-glosnych-slow/",
-      "source_name": "Polsat News",
-      "lang": "pl",
-      "title_pl": "\"Mógłbym powiedzieć: 'Nie lubię cię'\". Donald Trump wyjaśnił ws. Putina"
-    },
-    {
-      "title": "Wesele na 400 tys. osób. Niewiarygodna ceremonia w Indiach",
-      "snippet": "Przyjęcie weselne, które przyciągnęło aż 400 tys. gości, zorganizował dla swojej córki indyjski polityk Anant Singh. Ucztę przygotowywały setki kucharzy, natomiast specjalnie na potrzeby uroczystości przygotowano sześć lądowisk dla helikopterów. Jest jednak kilka problemów. Huczne przyjęcie odbyło się w najbiedniejszym stanie Indii, Biharze. Uwagę zwracają też poważne oskarżenia wobec gospodarza.",
-      "link": "https://www.polsatnews.pl/wiadomosc/2026-11-27/wesele-na-400-tys-osob-niewiarygodna-impreza-w-indiach-jest-jedno-ale/",
-      "source_name": "Polsat News",
-      "lang": "pl",
-      "title_pl": "Wesele na 400 tys. osób. Niewiarygodna ceremonia w Indiach"
-    },
-    {
-      "title": "NATO poderwało myśliwce i drona. Incydent na granicy Sojuszu",
-      "snippet": "Niezidentyfikowany dron naruszył w piątek nad ranem przestrzeń powietrzną Łotwy - przekazały tamtejsze siły zbrojne. W związku z tym NATO poderwało myśliwce i drona przechwytującego. Łotewskie wojsko ostrzegło, że do czasu zakończenia wojny w Ukrainie takie incydenty mogą się powtarzać.",
-      "link": "https://www.polsatnews.pl/wiadomosc/2026-11-27/nato-poderwalo-mysliwce-i-drona-incydent-na-granicy-sojuszu/",
-      "source_name": "Polsat News",
-      "lang": "pl",
-      "title_pl": "NATO poderwało myśliwce i drona. Incydent na granicy Sojuszu"
-    },
-    {
-      "title": "Historyczny sukces w japońskim zoo. Pierwszy taki przypadek na świecie",
-      "snippet": "Historyczny sukces japońskiego ogrodu zoologicznego Adventure World. Po raz pierwszy na świecie udało się rozmnożyć zagrożonego wyginięciem pingwina długoczubego dzięki sztucznemu zapłodnieniu. Narodziny samicy potwierdziły badania genetyczne. Osiągnięcie może mieć istotne znaczenie dla ochrony gatunku, którego populacja w naturze systematycznie maleje.",
-      "link": "https://www.polsatnews.pl/wiadomosc/2026-11-27/historyczny-sukces-w-japonskim-zoo-pierwszy-taki-przypadek-na-swiecie/",
-      "source_name": "Polsat News",
-      "lang": "pl",
-      "title_pl": "Historyczny sukces w japońskim zoo. Pierwszy taki przypadek na świecie"
-    },
-    {
-      "title": "Samolot \"zahaczył o skrzydło\" drugiego na lotnisku w Waszyngtonie",
-      "snippet": "Dwa samoloty w piątek zderzyły się skrzydłami na lotnisku w Waszyngtonie. Pasażer jednego z nich opisał zajście w rozmowie z brytyjskim nadawcą publicznym.",
-      "link": "https://tvn24.pl/swiat/usa-samolot-zahaczyl-o-skrzydlo-drugiego-na-lotnisku-ronalda-reagana-w-waszyngtonie-st9362083?source=rss",
+      "title": "Sklepy zamieniają w mieszkania. Nowy trend we włoskim mieście",
+      "snippet": "W mediolańskich dawnych lokalach usługowych, sklepach, a nawet warsztacie stolarskim powstają mieszkania. To nowa tendencja w mieście, gdzie ceny nieruchomości i ich wynajmu są rekordowo wysokie, a popyt duży.",
+      "link": "https://tvn24.pl/biznes/nieruchomosci/sklepy-i-warsztaty-zamieniaja-w-mieszkania-nowy-trend-w-mediolanie-st9362709?source=rss",
       "source_name": "TVN24",
       "lang": "pl",
-      "title_pl": "Samolot \"zahaczył o skrzydło\" drugiego na lotnisku w Waszyngtonie"
+      "title_pl": "Sklepy zamieniają w mieszkania. Nowy trend we włoskim mieście"
     },
     {
-      "title": "Włochy mogą zmienić prawo łowieckie. Kontrowersyjny projekt ustawy \"strzelaj do wszystkiego\"",
-      "snippet": "Nowe przepisy we Włoszech określają myśliwych jako zarządców dzikiej przyrody. Gminy mogłyby swobodniej poszerzać tereny łowieckie. Proponowane jest też rozszerzenie listy gatunków objętych polowaniami. Ustawa jest efektem działań lobbingowych grup myśliwskich i rolniczych przed przyszłorocznymi wyborami parlamentarnymi. Reforma przygotowana przez konserwatywny rząd Georgii Meloni wywołuje niepokój obrońców praw zwierząt. Materiał \"Faktów o świecie\".",
-      "link": "https://tvn24.pl/swiat/wlochy-izba-deputowanych-rozwaza-liberalizacje-prawa-lowieckiego-st9362076?source=rss",
+      "title": "Od mrozu w dzień szybko się nie uwolnimy. Czy wróci śnieg",
+      "snippet": "W najbliższych dniach Polska znajdzie się pod wpływem chłodnych mas powietrza. Nocami może być wyjątkowo chłodno - miejscami temperatura może spaść do nawet -15 stopni Celsjusza. Czy będzie szansa na słońce? Sprawdź najnowszą prognozę.",
+      "link": "https://tvn24.pl/tvnmeteo/prognoza/pogoda-w-polsce-od-mrozu-w-dzien-szybko-sie-nie-uwolnimy-na-horyzoncie-widac-opady-sniegu-st9362765?source=rss",
       "source_name": "TVN24",
       "lang": "pl",
-      "title_pl": "Włochy mogą zmienić prawo łowieckie. Kontrowersyjny projekt ustawy \"strzelaj do wszystkiego\""
+      "title_pl": "Od mrozu w dzień szybko się nie uwolnimy. Czy wróci śnieg"
     },
     {
-      "title": "Ukraina chce rozejmu na Morzu Czarnym",
-      "snippet": "Ukraina przekazała partnerom propozycje dotyczące warunków rozejmu na Morzu Czarnym i oczekuje na odpowiedź Rosji - oświadczył ukraiński minister spraw zagranicznych Andrij Sybiha. Zaznaczył, że Moskwa za każdym razem wysuwa \"nierealistyczne żądania\".",
-      "link": "https://tvn24.pl/swiat/szef-msz-ukrainy-oczekujemy-odpowiedzi-rosji-na-propozycje-rozejmu-na-morzu-czarnym-st9362032?source=rss",
+      "title": "Gwałtowne zamieszki w Albanii. Doszło do starć z policją",
+      "snippet": "W Tiranie, stolicy Albanii, doszło w sobotę do zamieszek podczas protestu. Demonstranci obrzucili policję kamieniami i koktajlami Mołotowa. To kolejna odsłona trwających od miesięcy demonstracji.",
+      "link": "https://tvn24.pl/swiat/gwaltowne-zamieszki-podczas-protestu-w-albanii-doszlo-do-starc-z-policja-st9362739?source=rss",
       "source_name": "TVN24",
       "lang": "pl",
-      "title_pl": "Ukraina chce rozejmu na Morzu Czarnym"
+      "title_pl": "Gwałtowne zamieszki w Albanii. Doszło do starć z policją"
     },
     {
-      "title": "\"Rządzi Kierwa\". Ludzie w partii wiedzą, w kogo inwestować",
-      "snippet": "W Koalicji Obywatelskiej mówią o nim, że stał się \"właścicielem partii\", że jest samowładny - a jednak na schedę po Donaldzie Tusku nie ma szans. O co więc chodzi Marcinowi Kierwińskiemu, który zbudował tak potężną strefę wpływów? Jedni mówią: kto rządzi w Warszawie, ma kontrolę nad partią. Inni: Kierwa po prostu zawsze chciał być prezydentem Warszawy.",
-      "link": "https://tvn24.pl/polska/w-koalicji-obywatelskiej-rzadzi-kierwa-ludzie-wiedza-w-kogo-inwestowac-st9361961?source=rss",
+      "title": "Kolejna edycja Balu Charytatywnego Fundacji TVN. Celem wsparcie ośrodka \"The Brain\"",
+      "snippet": "28 listopada 2026 roku Aula Główna Politechniki Warszawskiej stanie się scenerią Balu Fundacji TVN. W trakcie wydarzenia odbędzie się Aukcja Charytatywna, podczas której zostaną zebrane środki na projekty wspierające zdrowie psychiczne dzieci i młodzieży, w tym najnowszą inwestycję Fundacji - budowę innowacyjnego ośrodka \"The Brain\".",
+      "link": "https://tvn24.pl/biznes/z-kraju/bal-fundacji-tvn-2026-i-swietowanie-25-lecia-organizacji-celem-tegorocznej-aukcji-wsparcie-osrodka-the-brain-i-zdrowia-psychicznego-dzieci-i-mlodziezy-st9362720?source=rss",
       "source_name": "TVN24",
       "lang": "pl",
-      "title_pl": "\"Rządzi Kierwa\". Ludzie w partii wiedzą, w kogo inwestować"
+      "title_pl": "Kolejna edycja Balu Charytatywnego Fundacji TVN. Celem wsparcie ośrodka \"The Brain\""
     },
     {
-      "title": "Wołodymyr Zełenski tłumaczył się z ukraińskiej operacji w Libii. Miał przeprosić Giorgię Meloni",
-      "snippet": "Operacja ukraińskich sił przeciwko rosyjskim okrętom w Libii była tematem rozmów między premier Włoch Giorgią Meloni i prezydentem Ukrainy Wołodymyrem Zełenskim. Wcześniej Włochy ogłosiły, że - wbrew zapewnieniom Kijowa o koordynacji działań z partnerami - nie zostały poinformowane o akcji.",
-      "link": "https://tvn24.pl/swiat/wolodymyr-zelenski-tlumaczyl-sie-z-ukrainskiej-operacji-w-libii-mial-przeprosic-giorgie-meloni-st9362057?source=rss",
+      "title": "Media: Wołodymyr Zełenski chce całkowitego zniszczenia Mostu Krymskiego. Ukraina planuje ataki",
+      "snippet": "Prezydent Wołodymyr Zełenski chce, aby Most Krymski został całkowicie zburzony - powiedział dziennikowi \"The Telegraph\" jeden z ukraińskich wojskowych. Gazeta opisała też kulisy ostatnich uderzeń w przeprawę.",
+      "link": "https://tvn24.pl/swiat/media-wolodymyr-zelenski-chce-calkowitego-zniszczenia-mostu-krymskiego-ukraina-planuje-ataki-st9362545?source=rss",
       "source_name": "TVN24",
       "lang": "pl",
-      "title_pl": "Wołodymyr Zełenski tłumaczył się z ukraińskiej operacji w Libii. Miał przeprosić Giorgię Meloni"
+      "title_pl": "Media: Wołodymyr Zełenski chce całkowitego zniszczenia Mostu Krymskiego. Ukraina planuje ataki"
     },
     {
-      "title": "Tu w weekend ma ścisnąć największy mróz. Możliwe są ostrzeżenia IMGW",
-      "snippet": "Instytut Meteorologii i Gospodarki Wodnej opublikował prognozę zagrożeń na weekend. W części kraju ma złapać silny mróz. Sprawdź, gdzie trzeba się przygotować na szczególnie niskie wartości na termometrach.",
-      "link": "https://tvn24.pl/tvnmeteo/prognoza/tu-w-weekend-ma-scisnac-najwiekszy-mroz-mozliwe-sa-ostrzezenia-imgw-st9362006?source=rss",
+      "title": "Trzaskowski: Tysiąc złotych. Na tyle wyceniono próbę skłócenia Polaków z Ukraińcami",
+      "snippet": "Prezydent Warszawy Rafał Trzaskowski odniósł się do zniszczenia trzech pomników w stolicy. \"Tysiąc złotych (...). Na tyle wyceniono próbę skłócenia Polaków z Ukraińcami\" - napisał.",
+      "link": "https://tvn24.pl/tvnwarszawa/srodmiescie/warszawa-prezydent-warszawy-rafal-trzaskowski-odniosl-sie-do-zbezczeszczenia-pomnikow-bohaterow-getta-zolnierzy-wojska-polskiego-i-ofiar-wolynia-st9362711?source=rss",
       "source_name": "TVN24",
       "lang": "pl",
-      "title_pl": "Tu w weekend ma ścisnąć największy mróz. Możliwe są ostrzeżenia IMGW"
+      "title_pl": "Trzaskowski: Tysiąc złotych. Na tyle wyceniono próbę skłócenia Polaków z Ukraińcami"
     },
     {
-      "title": "Weto Nawrockiego, prokuratura o katastrofie smoleńskiej, śnieżyce na południu Polski",
-      "snippet": "Prezydent Karol Nawrocki zawetował ustawę o podatkach. Prokuratura przedstawiła wnioski w sprawie katastrofy smoleńskiej, a wystąpienie zakłócał poseł PiS Antoni Macierewicz. Południowa Polska zmaga się ze skutkami śnieżyc. Zobacz, co jeszcze warto wiedzieć w sobotę, 28 listopada.",
-      "link": "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-28-listopada-2026-roku-st9362074?source=rss",
+      "title": "Upał będzie nękał ich przez kilka dni. Mogą odczuwać nawet 42 stopnie",
+      "snippet": "W Panamie wydano ostrzeżenie przed upałem. Temperatura odczuwalna w kolejnych dniach może osiągać nawet 42 stopnie. Władze apelują do mieszkańców, by dużo pili, nosili jasne i przewiewne ubrania oraz unikali przebywania na pełnym słońcu.",
+      "link": "https://tvn24.pl/tvnmeteo/swiat/panama-upal-bedzie-nekal-ich-przez-kilka-dni-moga-odczuwac-nawet-42-stopnie-st9362707?source=rss",
       "source_name": "TVN24",
       "lang": "pl",
-      "title_pl": "Weto Nawrockiego, prokuratura o katastrofie smoleńskiej, śnieżyce na południu Polski"
+      "title_pl": "Upał będzie nękał ich przez kilka dni. Mogą odczuwać nawet 42 stopnie"
     },
     {
-      "title": "Poroniła w szpitalu, do domu wróciła z pojemnikiem. \"Każdy, kto otwierał lodówkę, starał się nie patrzeć\"",
-      "snippet": "Myślałam, że taka sytuacja jest normą - mówi Kamila. Po poronieniu dostała podpisany pojemnik z płodem, bo chciała przeprowadzić badania genetyczne. W takim przypadku wydanie materiału pacjentce jest zgodne z przepisami. Pielęgniarka poradziła, by przewieźć go w torbie na mrożonki z supermarketu. Joanna Tylman zabrała ciało dziecka do domu, choć nie planowała badań. Szpital przyznał później, że złamano procedurę. Obie kobiety mówią o tym samym: o upokorzeniu i pojemniku w domowej lodówce.",
-      "link": "https://tvn24.pl/bialystok/sprawa-joanny-tylman-ze-szpitala-w-suwalkach-po-poronieniu-wrocila-z-pojemnikiem-ze-szczatkami-st9358705?source=rss",
+      "title": "Ktoś ukradł rower kolarskiego mistrza świata",
+      "snippet": "Dawid Godziek, jeden z najlepszych kolarzy ekstremalnych na świecie, padł ofiarą kradzieży. Ktoś zabrał z jego garażu rower BMX. Teraz sportowiec poinformował, że pojazd został odnaleziony.",
+      "link": "https://tvn24.pl/katowice/zory-policja-znalazla-rower-mistrza-kolarstwa-st9362718?source=rss",
       "source_name": "TVN24",
       "lang": "pl",
-      "title_pl": "Poroniła w szpitalu, do domu wróciła z pojemnikiem. \"Każdy, kto otwierał lodówkę, starał się nie patrzeć\""
+      "title_pl": "Ktoś ukradł rower kolarskiego mistrza świata"
     },
     {
-      "title": "Mateusz Morawiecki z Andrzejem Dudą. Wspólne zdjęcie i krótki komentarz",
-      "snippet": "Były premier, a obecnie lider Rozwoju Plus Mateusz Morawiecki spotkał się z byłym prezydentem Andrzejem Dudą. O czym rozmawiali? Według Morawieckiego o \"polskich sprawach\", ale szczegóły nie są znane.",
-      "link": "https://tvn24.pl/polska/mateusz-morawiecki-z-andrzejem-duda-wspolne-zdjecie-i-krotki-komentarz-st9362024?source=rss",
+      "title": "Ostatnie testy na Lotnisku Chopina. Nadchodzą ważne zmiany dla pasażerów",
+      "snippet": "Trwają 72-godzinne testy ostatnich czterech skanerów, które zostały zainstalowane na Lotnisku Chopina w Warszawie - przekazał redakcji tvn24.pl Piotr Rudzki, rzecznik prasowy Polskich Portów Lotniczych. Jeśli zakończą się pozytywnie, już w poniedziałek 30 listopada na warszawskim lotnisku będą działały wszystkie urządzenia. Z maszynami związane są ułatwienia dla pasażerów.",
+      "link": "https://tvn24.pl/biznes/z-kraju/zmiany-na-lotnisku-chopina-nowe-skanery-moga-ruszyc-juz-od-poniedzialku-30-listopada-ulatwienia-dla-pasazerow-st9362508?source=rss",
       "source_name": "TVN24",
       "lang": "pl",
-      "title_pl": "Mateusz Morawiecki z Andrzejem Dudą. Wspólne zdjęcie i krótki komentarz"
+      "title_pl": "Ostatnie testy na Lotnisku Chopina. Nadchodzą ważne zmiany dla pasażerów"
+    },
+    {
+      "title": "Eksplozja nieopodal szkoły w Afganistanie. Nie żyją uczniowie, rannych ponad 100 osób",
+      "snippet": "Co najmniej 10 uczniów zginęło, a 110 innych osób zostało rannych w wybuchu niedaleko szkoły we wschodniej części Afganistanu - przekazała BBC. Przedstawiciel talibów wskazał na możliwą przyczynę wypadku.",
+      "link": "https://tvn24.pl/swiat/afganistan-wybuch-niedaleko-szkoly-nie-zyja-uczniowie-rannych-ponad-100-osob-st9362505?source=rss",
+      "source_name": "TVN24",
+      "lang": "pl",
+      "title_pl": "Eksplozja nieopodal szkoły w Afganistanie. Nie żyją uczniowie, rannych ponad 100 osób"
+    },
+    {
+      "title": "Pożar domku letniskowego, wśród poszkodowanych półtoraroczne dziecko",
+      "snippet": "Dwie osoby, w tym półtoraroczne dziecko, zostały poszkodowane w pożarze domku letniskowego w miejscowości Lutom w województwie pomorskim. Obie zostały przewiezione do szpitala.",
+      "link": "https://tvn24.pl/trojmiasto/lutom-pozar-domku-letniskowego-wsrod-poszkodowanych-poltoraroczne-dziecko-st9362409?source=rss",
+      "source_name": "TVN24",
+      "lang": "pl",
+      "title_pl": "Pożar domku letniskowego, wśród poszkodowanych półtoraroczne dziecko"
+    },
+    {
+      "title": "Chcieli ominąć korek pod prąd na S7. Zareagował jeden z kierowców",
+      "snippet": "Niebezpieczne zachowanie kierowców na S7 w pobliżu Nowego Dworu Mazowieckiego. Zawracali pod prąd, by nie stać w korku. Jeden z kierujących próbował ich powstrzymać przed wykonywaniem manewru. - Uznałem, że ich zachowanie jest niebezpieczne - powiedział.",
+      "link": "https://tvn24.pl/tvnwarszawa/okolice/kroczewo-s7-zawracali-pod-prad-na-s7-bo-nie-chcieli-stac-w-korku-nagranie-st9362502?source=rss",
+      "source_name": "TVN24",
+      "lang": "pl",
+      "title_pl": "Chcieli ominąć korek pod prąd na S7. Zareagował jeden z kierowców"
+    },
+    {
+      "title": "Ponad dwa miliony ludzi w strefie zagrożenia. \"Straciliśmy absolutnie wszystko\"",
+      "snippet": "Powódź nawiedziła w czwartek północne Peru. W zalanym mieście Piura do usuwania wody skierowano około 250 żołnierzy. Synoptycy zapowiadają, że do niedzieli może padać jeszcze mocniej, a ryzyko spływów błotnych i osuwisk dotyczy milionów mieszkańców.",
+      "link": "https://tvn24.pl/tvnmeteo/swiat/ponad-dwa-miliony-ludzi-w-strefie-zagrozenia-stracilismy-absolutnie-wszystko-st9362411?source=rss",
+      "source_name": "TVN24",
+      "lang": "pl",
+      "title_pl": "Ponad dwa miliony ludzi w strefie zagrożenia. \"Straciliśmy absolutnie wszystko\""
+    },
+    {
+      "title": "\"System nadmiernie obciąża ludzi\". Ekspert komentuje podatkowe weto prezydenta",
+      "snippet": "Wszędzie tam, gdzie konsument płaci konsumentowi pojawia się pytanie czy rachunek jest potrzebny - powiedział Kamil Sobolewski, główny ekonomista organizacji Pracodawców RP, w sobotnim programie \"Wstajesz i weekend\" w TVN24. Ekspert tłumaczył, jak wysokie podatki wpływają na rozwój szarej strefy. Dzień wcześniej prezydent Karol Nawrocki zawetował ustawę wprowadzającą nowe progi podatkowe.",
+      "link": "https://tvn24.pl/biznes/pieniadze/system-nadmiernie-obciaza-ludzi-ekspert-komentuje-podatkowe-weto-prezydenta-st9362161",
+      "source_name": "TVN24",
+      "lang": "pl",
+      "title_pl": "\"System nadmiernie obciąża ludzi\". Ekspert komentuje podatkowe weto prezydenta"
+    },
+    {
+      "title": "OpenAI kontra Apple. Padły zarzuty o kradzież",
+      "snippet": "OpenAI pozwało w piątek Apple zarzucając producentowi iPhone'a między innymi kradzież swoich tajemnic handlowych. Spółka Sama Altmana zrewanżowała się w ten sposób na pozew firmy, w którym została oskarżona o podkradanie pracowników w celu uzyskania dostępu do technologii.",
+      "link": "https://tvn24.pl/biznes/tech/openai-pozywa-apple-oskarza-producenta-iphone-a-o-kradziez-tajemnic-handlowych-st9362127",
+      "source_name": "TVN24",
+      "lang": "pl",
+      "title_pl": "OpenAI kontra Apple. Padły zarzuty o kradzież"
+    },
+    {
+      "title": "\"Ceny na stacjach powinny stopniowo spadać\". Prognozy na początek grudzień",
+      "snippet": "Ceny benzyny i oleju napędowego na stacjach w przyszłym tygodniu wzrosną o kilka groszy za litr, z kolei autogaz będzie tańszy - prognozuje biuro Reflex. Z kolei analitycy e-petrol.pl \"nie spodziewają się podwyżek cen paliw na stacjach\", pomimo napiętej sytuacji na rynku ropy naftowej.",
+      "link": "https://tvn24.pl/biznes/pieniadze/ceny-na-stacjach-powinny-stopniowo-spadac-prognozy-na-poczatek-grudzien-st9362111",
+      "source_name": "TVN24",
+      "lang": "pl",
+      "title_pl": "\"Ceny na stacjach powinny stopniowo spadać\". Prognozy na początek grudzień"
     },
     {
       "title": "Padła główna wygrana w Eurojackpot. Po raz czwarty z rzędu",
       "snippet": "W piątkowym losowaniu Eurojackpot padła główna wygrana - po raz czwarty z rzędu - w wysokości 10 milionów euro. W Polsce najwyższe były wygrane trzeciego stopnia. Oto wyniki losowania z 27 listopada 2026 roku.",
-      "link": "https://tvn24.pl/biznes/pieniadze/eurojackpot-wyniki-losowania-z-27-listopada-2026-padla-glowna-wygrana-jakie-liczby-wylosowano-st9362002?source=rss",
+      "link": "https://tvn24.pl/biznes/pieniadze/eurojackpot-wyniki-losowania-z-27-listopada-2026-padla-glowna-wygrana-jakie-liczby-wylosowano-st9362002",
       "source_name": "TVN24",
       "lang": "pl",
       "title_pl": "Padła główna wygrana w Eurojackpot. Po raz czwarty z rzędu"
-    },
-    {
-      "title": "Aleksandra Leo: prezydent zabiera najuboższym, a daje najbogatszym",
-      "snippet": "Prezydent Karol Nawrocki zachował się jak Grinch, który psuje święta - zgodzili się w programie \"#BezKitu\" TVN24 posłanka Centrum Aleksandra Leo oraz polityk Nowej Lewicy Sebastian Gajewski. Oboje skrytykowali w ten sposób zawetowanie przez Nawrockiego ustawy podwyższającej progi podatkowe.",
-      "link": "https://tvn24.pl/polska/aleksandra-leo-karol-nawrocki-zabiera-najubozszym-a-daje-najbogatszym-st9361966?source=rss",
-      "source_name": "TVN24",
-      "lang": "pl",
-      "title_pl": "Aleksandra Leo: prezydent zabiera najuboższym, a daje najbogatszym"
-    },
-    {
-      "title": "Próbował przemycić rzadkie żółwie. Na czarnym rynku są warte fortunę",
-      "snippet": "Służby skonfiskowały na holenderskim lotnisku 26 żółwi należących do zagrożonego gatunku. Znaleźli je w bagażu mężczyzny, który podróżował z Meksyku do Hongkongu. Prawdopodobnie miały trafić na czarny rynek w Azji, gdzie osiągają zawrotne kwoty.",
-      "link": "https://tvn24.pl/tvnmeteo/swiat/holandia-probowal-przemycic-rzadkie-zolwie-na-czarnym-rynku-sa-warte-fortune-st9361958?source=rss",
-      "source_name": "TVN24",
-      "lang": "pl",
-      "title_pl": "Próbował przemycić rzadkie żółwie. Na czarnym rynku są warte fortunę"
-    },
-    {
-      "title": "Chcą ogromnej kary dla Apple. Za nadużywanie dominującej pozycji",
-      "snippet": "Chilijski urząd antymonopolowy domaga się nałożenia na Apple 80 milionów dolarów kary w związku z systemem iOS - podał w piątek Reuters.",
-      "link": "https://tvn24.pl/biznes/ze-swiata/apple-i-ios-pod-lupa-regulatora-wniosek-o-80-mln-dolarow-kary-st9361988?source=rss",
-      "source_name": "TVN24",
-      "lang": "pl",
-      "title_pl": "Chcą ogromnej kary dla Apple. Za nadużywanie dominującej pozycji"
-    },
-    {
-      "title": "Antoni Macierewicz na konferencji prokuratury. \"A gdzie był przez wiele lat?\"",
-      "snippet": "Zapominamy cały czas o tym, że Antoni Macierewicz zgromadził w podkomisji dowody, które wprost mówiły, że tam nie doszło do zamachu - powiedział w \"Tak jest\" Piotr Świerczek, reporter \"Czarno na białym\". Skomentował w ten sposób przyjście posła PiS na konferencję prokuratury w sprawie katastrofy smoleńskiej. Przypomniał, że polityk był wielokrotnie zapraszany do studia TVN24.",
-      "link": "https://tvn24.pl/polska/antoni-macierewicz-na-konferencji-prokuratury-w-sprawie-katastrofy-smolenskiej-komentarz-piotra-swierczka-st9361894?source=rss",
-      "source_name": "TVN24",
-      "lang": "pl",
-      "title_pl": "Antoni Macierewicz na konferencji prokuratury. \"A gdzie był przez wiele lat?\""
     },
     {
       "title": "\"To często cyrk\". Zarzuty franczyzobiorców i odpowiedzi Żabki",
@@ -285,164 +293,164 @@
       "title_pl": "Kolejna odsłona sporu o rachunki Trybunału Konstytucyjnego. NBP zwrócił się do prokuratury"
     },
     {
-      "title": "Hakerzy włamali się do kluczowego systemu sił powietrznych USA. \"Bardzo poważne naruszenie\"",
-      "snippet": "Hakerzy włamali się do Cloud One, głównej platformy chmurowej wykorzystywanej przez siły powietrzne USA - poinformował w piątek Reuters, powołując się na źródła zaznajomione ze sprawą. Cyberatak mógł zagrozić bezpieczeństwu kluczowych danych.",
-      "link": "https://tvn24.pl/biznes/tech/hakerzy-zaatakowali-cloud-one-kluczowy-system-sil-powietrznych-usa-st9361471",
-      "source_name": "TVN24",
-      "lang": "pl",
-      "title_pl": "Hakerzy włamali się do kluczowego systemu sił powietrznych USA. \"Bardzo poważne naruszenie\""
-    },
-    {
-      "title": "Opłata cukrowa po raz drugi zawetowana przez prezydenta",
-      "snippet": "Podwyżka stawek opłaty cukrowej ponownie spotkała się z wetem prezydenta. Karol Nawrocki argumentował, że zmiany dotknęłyby nie tylko słodkich napojów gazowanych, lecz także polskich soków.",
-      "link": "https://tvn24.pl/biznes/pieniadze/prezydent-karol-nawrocki-zawetowal-podwyzke-oplaty-cukrowej-st9361308",
-      "source_name": "TVN24",
-      "lang": "pl",
-      "title_pl": "Opłata cukrowa po raz drugi zawetowana przez prezydenta"
-    },
-    {
-      "title": "Kto straci najwięcej na prezydenckim wecie w sprawie PIT. Wyliczenia eksperta",
-      "snippet": "Najbardziej tracą pracownicy z dochodem powyżej 120 tysięcy złotych - podkreślił Piotr Juszczyk, ekspert inFakt w komentarzu dla tvn24.pl. Weto prezydenta Karola Nawrockiego oznacza, że planowana obniżka PIT nie wejdzie w życie, a część podatników nie zyska nawet 3,6 tysiąca złotych rocznie. Skutki tej decyzji odczują przede wszystkim pod koniec roku, po przekroczeniu progu podatkowego.",
-      "link": "https://tvn24.pl/biznes/pieniadze/weto-prezydenta-karola-nawrockiego-w-sprawie-progow-podatkowych-ile-nie-zyskaja-pracownicy-w-2027-roku-wyliczenia-st9361251",
-      "source_name": "TVN24",
-      "lang": "pl",
-      "title_pl": "Kto straci najwięcej na prezydenckim wecie w sprawie PIT. Wyliczenia eksperta"
-    },
-    {
-      "title": "Nie będzie niższych podatków dla milionów Polaków. Decyzja prezydenta",
-      "snippet": "Prezydent Karol Nawrocki zawetował ustawę.",
-      "link": "https://tvn24.pl/biznes/z-kraju/prezydent-karol-nawrocki-zawetowal-ustawe-podnoszaca-progi-podatkowe-st9356538",
-      "source_name": "TVN24",
-      "lang": "pl",
-      "title_pl": "Nie będzie niższych podatków dla milionów Polaków. Decyzja prezydenta"
-    },
-    {
-      "title": "Kojima na spotkaniu z CD Projekt Red. Padły słowa o wymianie doświadczeń",
-      "snippet": "Hideo Kojima wraz z członkami Kojima Productions odwiedził Warszawę i spotkał się z przedstawicielami CD Projekt Red. Rozmowy dotyczyły doświadczeń związanych z produkcją gier, ale żadna ze stron nie zapowiedziała oficjalnej współpracy. Uwagę fanów przyciągnęły również zdjęcia ze stolicy.",
-      "link": "https://tvn24.pl/biznes/tech/hideo-kojima-odwiedzil-cd-projekt-red-w-warszawie-czy-szykuje-sie-wspolpraca-st9360547",
-      "source_name": "TVN24",
-      "lang": "pl",
-      "title_pl": "Kojima na spotkaniu z CD Projekt Red. Padły słowa o wymianie doświadczeń"
-    },
-    {
-      "title": "Dwa miliardy euro więcej z budżetu i pieniądze z ETS. Co Polska przywozi z unijnego szczytu",
-      "snippet": "Wszyscy zobowiązali się, aby Polska została wyłączona z mechanizmu przekazywania do unijnego budżetu wpływów ze sprzedaży uprawnień w systemie ETS - powiedział premier Donald Tusk po zakończeniu szczytu Unii Europejskiej. Jak podkreślił, środki te pozostaną w Polsce. Dodał, że w unijnym budżecie na lata 2028-2034 Polska może otrzymać na politykę rolną i spójności około dwóch miliardów euro więcej niż w obecnej perspektywie finansowej.",
-      "link": "https://tvn24.pl/biznes/z-kraju/donald-tusk-po-szczycie-ue-pieniadze-z-ets-maja-zostawac-w-polsce-st9360588",
-      "source_name": "TVN24",
-      "lang": "pl",
-      "title_pl": "Dwa miliardy euro więcej z budżetu i pieniądze z ETS. Co Polska przywozi z unijnego szczytu"
-    },
-    {
-      "title": "\"Skutki będą wstrząsające\". Humanoidalne roboty odmienią rynek pracy",
-      "snippet": "Humanoidalne roboty napędzane sztuczną inteligencją mogą w ciągu 5-15 lat na dobre wejść na rynek pracy. Obniżą koszty produkcji i ceny wielu towarów, ale jednocześnie doprowadzą do likwidacji licznych etatów. Gospodarcze skutki tej rewolucji mogą okazać się wstrząsające - ocenił tygodnik \"Economist\".",
-      "link": "https://tvn24.pl/biznes/tech/economist-roboty-humanoidalne-obniza-koszty-produkcji-ale-zlikwiduja-tysiace-miejsc-pracy-st9360411",
-      "source_name": "TVN24",
-      "lang": "pl",
-      "title_pl": "\"Skutki będą wstrząsające\". Humanoidalne roboty odmienią rynek pracy"
-    },
-    {
-      "title": "Stopnie alarmowe w Polsce. Premier podpisał nowe zarządzenia",
-      "snippet": "Premier Donald Tusk podpisał zarządzenia przedłużające obowiązywanie stopni alarmowych do 1 marca 2027 roku - poinformowało Rządowe Centrum Bezpieczeństwa. W całym kraju nadal będą obowiązywać stopnie BRAVO i BRAVO-CRP. Utrzymano również stopień BRAVO dla polskiej infrastruktury energetycznej za granicą oraz stopień CHARLIE na wybranych liniach kolejowych.",
-      "link": "https://tvn24.pl/biznes/z-kraju/stopnie-alarmowe-w-polsce-przedluzone-premier-donald-tusk-podpisal-nowe-zarzadzenia-st9360215",
-      "source_name": "TVN24",
-      "lang": "pl",
-      "title_pl": "Stopnie alarmowe w Polsce. Premier podpisał nowe zarządzenia"
-    },
-    {
-      "title": "Potężne burze przeszły przez USA. Setki tysięcy ludzi bez prądu",
-      "snippet": "Dzień po Święcie Dziękczynienia, po burzach, które przeszły przez wschodnie wybrzeże Ameryki, odnotowano wciąż 360 tys. przerw w dostawie prądu - poinformował monitorujący awarie energetyczne portal poweroutage.us. Największe problemy odnotowano w Pensylwanii oraz w Missouri. Opóźnionych lub odwołanych było ponad 4 tys. lotów.",
-      "link": "https://wydarzenia.interia.pl/zagranica/news-potezne-burze-przeszly-przez-usa-setki-tysiecy-ludzi-bez-pra,nId,23580451",
+      "title": "Duża awaria w Gdańsku. Dziesiątki budynków bez ogrzewania",
+      "snippet": "Poważna awaria sieci ciepłowniczej w Gdańsku. Początkowo 147 budynków zostało pozbawionych ogrzewania, a z uszkodzonej instalacji przy ulicy Myśliwskiej wydobywał się słup wody. Pracownicy GPEC rozpoczęli usuwanie awarii i stopniowe przywracanie dostaw ciepła. Według najnowszych informacji lokalnych mediów liczba budynków bez ogrzewania zmniejszyła się.",
+      "link": "https://wydarzenia.interia.pl/pomorskie/news-duza-awaria-w-gdansku-dziesiatki-budynkow-bez-ogrzewania,nId,23580539",
       "source_name": "Interia",
       "lang": "pl",
-      "title_pl": "Potężne burze przeszły przez USA. Setki tysięcy ludzi bez prądu"
+      "title_pl": "Duża awaria w Gdańsku. Dziesiątki budynków bez ogrzewania"
     },
     {
-      "title": "Pojednanie Rozwój Plus z PiS? Polacy zabrali głos",
-      "snippet": "Niemal 40 proc. Polaków nie wierzy w powrót polityków Rozwoju Plus do PiS przed przyszłorocznymi wyborami parlamentarnymi. Niewielu mniej ankietowanych uważa natomiast, że do takiego powrotu dojdzie - wynika z sondażu SW Research dla Onetu.",
-      "link": "https://wydarzenia.interia.pl/kraj/news-pojednanie-rozwoj-plus-z-pis-polacy-zabrali-glos,nId,23580450",
+      "title": "\"Niemiecka pogarda\". Pałac reaguje po decyzji Bundestagu",
+      "snippet": "Miliony ofiar niemieckiej okupacji dziś dalej słyszą niemiecką pogardę - stwierdził szef Biura Polityki Międzynarodowej w kancelarii prezydenta Marcin Przydacz. W ten sposób odniósł się do ustawy budżetowej na kolejny rok przyjętej w piątek przez Bundestag, w której zabrakło środków na odszkodowania dla ofiar II wojny światowej.",
+      "link": "https://wydarzenia.interia.pl/kraj/news-niemiecka-pogarda-palac-reaguje-po-decyzji-bundestagu,nId,23580540",
       "source_name": "Interia",
       "lang": "pl",
-      "title_pl": "Pojednanie Rozwój Plus z PiS? Polacy zabrali głos"
+      "title_pl": "\"Niemiecka pogarda\". Pałac reaguje po decyzji Bundestagu"
     },
     {
-      "title": "Morawiecki spotkał się z Dudą. Tajemniczy wpis polityka",
-      "snippet": "Mateusz Morawiecki spotkał się z Andrzejem Dudą. Polityk zamieścił w mediach społecznościowych komentarz i wspólne zdjęcie z byłym prezydentem. \"Porozmawialiśmy o polskich sprawach\" - wskazał.",
-      "link": "https://wydarzenia.interia.pl/kraj/news-morawiecki-spotkal-sie-z-duda-tajemniczy-wpis-polityka,nId,23580447",
+      "title": "Spór Sikorskiego z ambasadorami. \"Po co te uwagi?\"",
+      "snippet": "Trwa spór między szefem MSZ Radosławem Sikorskim a ambasadorami Jakubem Kumochem i Pawłem Solochem. Minister zarzuca im porzucenie placówek, a oni mu kłamstwo. Według Kumocha, ostatnie wypowiedzi Sikorskiego \"świadczą o nerwowości\".",
+      "link": "https://wydarzenia.interia.pl/kraj/news-spor-sikorskiego-z-ambasadorami-po-co-te-uwagi,nId,23580528",
       "source_name": "Interia",
       "lang": "pl",
-      "title_pl": "Morawiecki spotkał się z Dudą. Tajemniczy wpis polityka"
+      "title_pl": "Spór Sikorskiego z ambasadorami. \"Po co te uwagi?\""
     },
     {
-      "title": "Atak, którym chwalił się Zełenski. Rosjanie mieli pilnie zawrócić statki",
-      "snippet": "Po tym, jak Ukraińcy zatopili rosyjską korwetę Merkury, Rosjanie zawrócili swoje statki na Morzu Śródziemnym - ustaliła agencja Reutera. Chodzi o niedawny i - jak się okazało - kontrowersyjny atak u wybrzeży Libii. W reakcji na jedno z oświadczeń dotyczące tego wydarzenia Włochy zarzuciły Wołodymyrowi Zełenskiemu kłamstwo.",
-      "link": "https://wydarzenia.interia.pl/ukraina-rosja/news-atak-ktorym-chwalil-sie-zelenski-rosjanie-mieli-pilnie-zawro,nId,23580446",
+      "title": "Trzaskowski odpowiada Zacharowej. W tle zniszczone pomniki",
+      "snippet": "\"Tysiąc złotych. Tyle kosztowało zbezczeszczenie pamięci Bohaterów Getta, żołnierzy Wojska Polskiego i ofiar Wołynia\" - napisał Rafał Trzaskowski. Prezydent Warszawy odniósł się do zatrzymań w sprawie dewastacji stołecznych pomników. Śledczy podejrzewają, że sprawcy działali na zlecenie rosyjskiego wywiadu. Polityk skierował też mocne słowa pod adresem rzeczniczki rosyjskiego MSZ.",
+      "link": "https://wydarzenia.interia.pl/mazowieckie/news-trzaskowski-odpowiada-zacharowej-w-tle-zniszczone-pomniki,nId,23580519",
       "source_name": "Interia",
       "lang": "pl",
-      "title_pl": "Atak, którym chwalił się Zełenski. Rosjanie mieli pilnie zawrócić statki"
+      "title_pl": "Trzaskowski odpowiada Zacharowej. W tle zniszczone pomniki"
     },
     {
-      "title": "Armia Chin ćwiczy desant. Drażnią wyspę, ekspert zwraca uwagę na szczegół",
-      "snippet": "Chińskie wojsko przeprowadza kolejne manewry wojskowe w okolicach Tajwanu. Ćwiczenia z udziałem wojsk desantowych zorganizowano w prowincji Fujian. Jak poinformowano, w trakcie działań testowana jest m.in. nowa metoda lądowania wojsk na wybrzeżu wyspy.",
-      "link": "https://wydarzenia.interia.pl/zagranica/news-chinska-armia-cwiczy-desant-draznia-wyspe-ekspert-zwraca-uwa,nId,23580440",
+      "title": "13 mandatów, 141 pouczeń. MSWiA zdecydowało w sprawie strefy buforowej",
+      "snippet": "Obowiązywanie tzw. strefy buforowej przy granicy z Białorusią zostanie przedłużone o kolejne 90 dni. Rozporządzenie w tej sprawie zostało już podpisane przez szefa MSWiA Marcina Kierwińskiego. Będzie to już dziesiąte przedłużenie zakazu przebywania w strefie nadgranicznej przyległej do granicy państwowej z Białorusią.",
+      "link": "https://wydarzenia.interia.pl/kraj/news-13-mandatow-141-pouczen-mswia-zdecydowalo-w-sprawie-strefy-b,nId,23580517",
       "source_name": "Interia",
       "lang": "pl",
-      "title_pl": "Armia Chin ćwiczy desant. Drażnią wyspę, ekspert zwraca uwagę na szczegół"
+      "title_pl": "13 mandatów, 141 pouczeń. MSWiA zdecydowało w sprawie strefy buforowej"
     },
     {
-      "title": "Rekordowy budżet, pieniędzy dla polskich ofiar brak. Poruszenie w Niemczech",
-      "snippet": "Rekordowy budżet Niemiec, ale bez pieniędzy dla polskich ofiar niemieckiej okupacji. Bundestag uchwalił plan wydatków na 2027 rok. Choć część polityków i dziennikarzy apelowała o uwzględnienie w nim środków na \"gest humanitarny\" wobec Polski, taka decyzja nie zapadła. Pojawiają się pytania, co w obecnej sytuacji zrobi polski rząd.",
-      "link": "https://wydarzenia.interia.pl/zagranica/news-rekordowy-budzet-ale-bez-pieniedzy-dla-polskich-ofiar-porusz,nId,23580441",
+      "title": "\"Rządzi Kierwa\". Nowe ustalenia o wpływach Marcina Kierwińskiego",
+      "snippet": "\"To Kierwiński faktycznie rządzi Warszawą, nie Trzaskowski\" - twierdzi jeden z polityków Koalicji Obywatelskiej, cytowanych przez TVN24. Dziennikarze stacji przedstawili nowe ustalenia dotyczące wpływów szefa MSWiA i jego relacji z Donaldem Tuskiem. Z rozmów z działaczami wyłania się obraz polityka, który przez lata budował silną pozycję w partyjnych strukturach, ale niekoniecznie może liczyć na zaufanie premiera.",
+      "link": "https://wydarzenia.interia.pl/kraj/news-rzadzi-kierwa-nowe-ustalenia-o-wplywach-marcina-kierwinskieg,nId,23580501",
       "source_name": "Interia",
       "lang": "pl",
-      "title_pl": "Rekordowy budżet, pieniędzy dla polskich ofiar brak. Poruszenie w Niemczech"
+      "title_pl": "\"Rządzi Kierwa\". Nowe ustalenia o wpływach Marcina Kierwińskiego"
     },
     {
-      "title": "Rosja pozbawiona paliwa do niszczycielskich rakiet. Pomogła \"Czarna Iskra\"",
-      "snippet": "Ukraińska armia we współpracy z rosyjskim ruchem rebelianckim \"Czarna Iskra\" przeprowadziła atak na zakłady kauczuku syntetycznego w obwodzie tulskim. Jak informuje Sztab Generalny ZSU, wybuchy doprowadziły do poważnych uszkodzeń i ograniczenia dostaw paliwa rakietowego m.in. używanego w pociskach balistycznych Iskander. To właśnie one spadają na ukraińskie miasta.",
-      "link": "https://wydarzenia.interia.pl/ukraina-rosja/news-rosja-pozbawiona-paliwa-do-niszczycielskich-rakiet-pomogla-c,nId,23580417",
+      "title": "Incydent nad brytyjską bazą. Amerykanie zestrzelili sześć dronów",
+      "snippet": "Amerykańska armia zestrzeliła sześć dronów, które pojawiły się w połowie listopada nad bazą Królewskich Sił Powietrznych Wielkiej Brytanii w Suffolk - informuje \"Financial Times\". Nie wiadomo, czy drony były uzbrojone, czy też służyły do celów wywiadowczych.",
+      "link": "https://wydarzenia.interia.pl/zagranica/news-incydent-nad-brytyjska-baza-amerykanie-zestrzelili-szesc-dro,nId,23580511",
       "source_name": "Interia",
       "lang": "pl",
-      "title_pl": "Rosja pozbawiona paliwa do niszczycielskich rakiet. Pomogła \"Czarna Iskra\""
+      "title_pl": "Incydent nad brytyjską bazą. Amerykanie zestrzelili sześć dronów"
     },
     {
-      "title": "Śledztwo ws. Pegasusa. Jest zarzut dla byłego komendanta głównego policji",
-      "snippet": "Były komendant główny policji Jarosław Sz. usłyszał zarzut niedopełnienia obowiązków w śledztwie dotyczącym wykorzystania systemu Pegasus. Prokuratura twierdzi, że jego decyzje działały na szkodę interesu publicznego. Sz. nie przyznał się do zarzucanych mu czynów.",
-      "link": "https://wydarzenia.interia.pl/kraj/news-sledztwo-ws-pegasusa-jest-zarzut-dla-bylego-komendanta-glown,nId,23580424",
+      "title": "Została ranna w ataku w Krakowie. Tak wspomina moment tragedii",
+      "snippet": "Przeżyłam, ale straciłam życie - mówi w rozmowie z portalem WP pani Angelika, która została poważnie ranna w zamachu na krakowskim Rynku Głównym. W ataku zginęła jej najbliższa przyjaciółka Iza.",
+      "link": "https://wydarzenia.interia.pl/malopolskie/news-zostala-ranna-w-ataku-w-krakowie-tak-wspomina-moment-tragedi,nId,23580493",
       "source_name": "Interia",
       "lang": "pl",
-      "title_pl": "Śledztwo ws. Pegasusa. Jest zarzut dla byłego komendanta głównego policji"
+      "title_pl": "Została ranna w ataku w Krakowie. Tak wspomina moment tragedii"
     },
     {
-      "title": "Nastolatek rzucił się na matkę, zadał kilka ciosów. Dramat na Dolnym Śląsku",
-      "snippet": "14-latek z Twardogóry (woj. dolnośląskie) zaatakował nożem swoją matkę, zadając jej trzy ciosy. Kobieta jest przytomna, trafiła do szpitala - przekazała Interii wrocławska Prokuratura Okręgowa. Chłopiec został zatrzymany przez policję - z uwagi na jego wiek o jego losie zadecyduje sąd rodzinny.",
-      "link": "https://wydarzenia.interia.pl/dolnoslaskie/news-nastolatek-rzucil-sie-na-matke-zadal-kilka-ciosow-dramat-na,nId,23580375",
+      "title": "Skuteczny atak Ukraińców. Płonie rosyjska rafineria",
+      "snippet": "Ukraińskie drony uderzyły w rafinerię w Nowoszachtyńsku w rosyjskim obwodzie rostowskim oraz w przepompownię ropy w obwodzie samarskim - informują ukraińskie media. W obu zakładach w skutek ataków doszło do pożarów.",
+      "link": "https://wydarzenia.interia.pl/ukraina-rosja/news-skuteczny-atak-ukraincow-plonie-rosyjska-rafineria,nId,23580479",
       "source_name": "Interia",
       "lang": "pl",
-      "title_pl": "Nastolatek rzucił się na matkę, zadał kilka ciosów. Dramat na Dolnym Śląsku"
+      "title_pl": "Skuteczny atak Ukraińców. Płonie rosyjska rafineria"
     },
     {
-      "title": "Putin chce potężnej floty. Rosja zaprezentowała pierwszy taki okręt",
-      "snippet": "Władimir Putin wziął udział w ceremonii podniesienia bandery na podwodnym okręcie atomowym Perm. Kreml przedstawia to jako zapowiedź modernizacji marynarki wojennej. Kontekst wskazuje jednak, że jednostka może zostać wykorzystana do kolejnych uderzeń na Ukrainę. Jeśli tak się stanie, Kijów będzie miał do czynienia z pierwszym tego typu okrętem.",
-      "link": "https://wydarzenia.interia.pl/ukraina-rosja/news-putin-chce-poteznej-floty-rosja-zaprezentowala-pierwszy-taki,nId,23580399",
+      "title": "Kto stoi za uderzeniem w Kierwińskiego? \"Wszystko wskazuje na jeden adres\"",
+      "snippet": "- Kto poluje na ministra Kierwińskiego? - pytała Dorota Gawryluk w \"Kalejdoskopie Wydarzeń\" w Polsat News, komentując doniesienia o wpłatach na kampanię szefa MSWiA. Dziennikarka przedstawiła teorię, dotyczącą kulis publikacji, a Jan Wróbel porównał sytuację Kierwińskiego do politycznych losów Grzegorza Schetyny. W programie poruszono również temat politycznych nominacji w spółkach Skarbu Państwa.",
+      "link": "https://wydarzenia.interia.pl/kraj/news-kto-stoi-za-uderzeniem-w-kierwinskiego-wszystko-wskazuje-na,nId,23580478",
       "source_name": "Interia",
       "lang": "pl",
-      "title_pl": "Putin chce potężnej floty. Rosja zaprezentowała pierwszy taki okręt"
+      "title_pl": "Kto stoi za uderzeniem w Kierwińskiego? \"Wszystko wskazuje na jeden adres\""
     },
     {
-      "title": "Liderka AfD wzywa do deportacji migrantów. Mówi o Ukrainie, \"mam nadzieję\"",
-      "snippet": "Po zakończeniu wojny ukraińscy uchodźcy powinni wrócić do domów - twierdzi współprzewodnicząca AfD Alice Weidel. To kolejna wypowiedź przedstawicieli tej partii, w której wspomina się o opuszczeniu Niemiec przez znajdujących się tam obcokrajowców.",
-      "link": "https://wydarzenia.interia.pl/zagranica/news-liderka-afd-wzywa-do-deportacji-migrantow-wskazala-na-ukrain,nId,23580402",
+      "title": "Od Krągłego Goraja po dolinę Bugu. Gdzie leżą wschodnie rekordy?",
+      "snippet": "Jeden widoczny jest z przejścia granicznego, a drugi mieści się tam, gdzie Bug żegna się z Polską. Planując wycieczkę na wschód naszego kraju, warto wziąć pod uwagę najwyższy i najniższy punkt tej części Polski.",
+      "link": "https://wydarzenia.interia.pl/ciekawostki/news-od-kraglego-goraja-po-doline-bugu-gdzie-leza-wschodnie-rekor,nId,23571949",
       "source_name": "Interia",
       "lang": "pl",
-      "title_pl": "Liderka AfD wzywa do deportacji migrantów. Mówi o Ukrainie, \"mam nadzieję\""
+      "title_pl": "Od Krągłego Goraja po dolinę Bugu. Gdzie leżą wschodnie rekordy?"
     },
     {
-      "title": "Koszt opinii biegłych ws. katastrofy smoleńskiej. Prokuratura ujawnia",
-      "snippet": "Opinia biegłych w sprawie katastrofy smoleńskiej kosztowała \"miliony złotych\" - przekazał rzecznik Prokuratury Krajowej Przemysław Nowak. Nad jej przygotowaniem pracował międzynarodowy zespół ponad 20 ekspertów. Według nich do tragedii doprowadziły liczne błędy podczas podchodzenia do lądowania.",
-      "link": "https://wydarzenia.interia.pl/kraj/news-koszt-opinii-bieglych-ws-katastrofy-smolenskiej-prokuratura,nId,23580389",
+      "title": "Polacy chcą zmiany premiera? Nowy sondaż nie pozostawia złudzeń",
+      "snippet": "Czy Donald Tusk powinien pozostać premierem, jeśli obecna koalicja utrzyma władzę po wyborach w 2027 roku? O to zapytano Polaków w najnowszym sondażu SW Research dla \"Rzeczpospolitej\". Wyniki pokazują, że przyszłość obecnego szefa rządu budzi wyraźne emocje. Szczególnie interesujące są odpowiedzi najmłodszych badanych.",
+      "link": "https://wydarzenia.interia.pl/kraj/news-polacy-chca-zmiany-premiera-nowy-sondaz-nie-pozostawia-zludz,nId,23580464",
       "source_name": "Interia",
       "lang": "pl",
-      "title_pl": "Koszt opinii biegłych ws. katastrofy smoleńskiej. Prokuratura ujawnia"
+      "title_pl": "Polacy chcą zmiany premiera? Nowy sondaż nie pozostawia złudzeń"
+    },
+    {
+      "title": "Spadek po bracie, który ma dzieci. Kto dziedziczy? Takie są zasady",
+      "snippet": "Dziedziczenie po rodzeństwie często rodzi nieporozumienia, zwłaszcza gdy w grę wchodzą prawa dzieci zmarłego. Wyjaśniamy, kiedy brat lub siostra mogą liczyć na spadek i na jakich zasadach odbywa się podział majątku.",
+      "link": "https://biznes.interia.pl/finanse/news-spadek-po-bracie-ktory-ma-dzieci-kto-dziedziczy-takie-sa-zas,nId,23579300",
+      "source_name": "Interia Biznes",
+      "lang": "pl",
+      "title_pl": "Spadek po bracie, który ma dzieci. Kto dziedziczy? Takie są zasady"
+    },
+    {
+      "title": "Jak legalnie wejść do mieszkania, które wynajmuje się innej osobie?",
+      "snippet": "Zawarcie umowy najmu ogranicza swobodę właściciela w dysponowaniu lokalem. Choć prawo własności pozostaje po stronie wynajmującego, to legalnie nie może on w dowolnej chwili wejść do mieszkania. Wyjaśniamy w jakich sytuacjach może to zrobić i co grozi za złamanie przepisów.",
+      "link": "https://biznes.interia.pl/nieruchomosci/news-jak-legalnie-wejsc-do-najmowanego-mieszkania-oto-co-mowia-pr,nId,23578638",
+      "source_name": "Interia Biznes",
+      "lang": "pl",
+      "title_pl": "Jak legalnie wejść do mieszkania, które wynajmuje się innej osobie?"
+    },
+    {
+      "title": "\"Towar przeceniony nie podlega zwrotowi”. Kiedy sklep może tak ustanowić?",
+      "snippet": "Towar kupiony na wyprzedaży internetowej zwykle możesz zwrócić w ciągu 14 dni od odbioru. W sklepie stacjonarnym zwrot pełnowartościowego produktu zależy od zasad sprzedawcy. Jeśli rzecz ma wadę, możesz ją reklamować także wtedy, gdy była przeceniona.",
+      "link": "https://biznes.interia.pl/finanse/news-czy-mozna-zwrocic-przeceniony-towar-w-sklepie-i-online-inne,nId,23577733",
+      "source_name": "Interia Biznes",
+      "lang": "pl",
+      "title_pl": "\"Towar przeceniony nie podlega zwrotowi”. Kiedy sklep może tak ustanowić?"
+    },
+    {
+      "title": "Jesienno-zimowe ceny warzyw. Import zastępuje krajowe uprawy pomidorów",
+      "snippet": "Weszliśmy w okres jesienno-zimowy warzyw, co oznacza zmiany ich cen na rynku. Z ostatniego raportu rynku hurtowego w Broniszach wynika, że import ogórków z Rosji wygasł. Na rynku z kolei miejsce rodzimych pomidorów zajmują tańsze importowane. Cieszy jednak cena papryki, która utrzymuje się na względnie stałym poziomie.",
+      "link": "https://biznes.interia.pl/finanse/news-polskie-warzywa-ustepuja-miejsca-importowanym-za-pomidory-za,nId,23579032",
+      "source_name": "Interia Biznes",
+      "lang": "pl",
+      "title_pl": "Jesienno-zimowe ceny warzyw. Import zastępuje krajowe uprawy pomidorów"
+    },
+    {
+      "title": "Zachód Polski pustoszeje. Niektóre regiony stracą jedną trzecią mieszkańców",
+      "snippet": "Co trzeci mieszkaniec w wieku poprodukcyjnym i powiaty, z których może całkiem zniknąć nawet jedna trzecia mieszkańców - taki \"czarny\" scenariusz rysuje się na nadchodzące dekady dla Dolnego Śląska. Z ustaleń badawczych wynika, że Dolny Śląsk doświadcza bezprecedensowych zmian.",
+      "link": "https://biznes.interia.pl/gospodarka/news-zachod-polski-pustoszeje-niektore-regiony-straca-jedna-trzec,nId,23580490",
+      "source_name": "Interia Biznes",
+      "lang": "pl",
+      "title_pl": "Zachód Polski pustoszeje. Niektóre regiony stracą jedną trzecią mieszkańców"
+    },
+    {
+      "title": "Sami twórcy AI straszą zagładą ludzkości. Ekspert: To może być marketing",
+      "snippet": "Pojawiające się coraz częściej ostrzeżenia przed skutkami upowszechniania coraz doskonalszych modeli sztucznej inteligencji (AI) mogą mieć podłoże marketingowe - zwraca uwagę prof. Tomasz Trzciński, dyrektor Centrum Badań i Rozwoju w IDEAS Instytucie Badawczym.",
+      "link": "https://biznes.interia.pl/gospodarka/news-strasza-zaglada-ludzkosci-ekspert-to-moze-byc-po-prostu-mark,nId,23580481",
+      "source_name": "Interia Biznes",
+      "lang": "pl",
+      "title_pl": "Sami twórcy AI straszą zagładą ludzkości. Ekspert: To może być marketing"
+    },
+    {
+      "title": "Kierowcy muszą mieć się na baczności. Za to grozi utrata prawa jazdy",
+      "snippet": "Od soboty, 21 listopada, kierowcy łamiący przepisy na przejazdach kolejowych muszą liczyć się nie tylko z wysokim mandatem i punktami karnymi. Policjant może od ręki zatrzymać im prawo jazdy aż na trzy miesiące. W całym kraju za niebezpieczne wykroczenia dokumenty straciło już kilkunastu kierowców.",
+      "link": "https://biznes.interia.pl/finanse/news-nowe-kary-dla-kierowcow-policja-moze-zabrac-prawo-jazdy-na-t,nId,23578783",
+      "source_name": "Interia Biznes",
+      "lang": "pl",
+      "title_pl": "Kierowcy muszą mieć się na baczności. Za to grozi utrata prawa jazdy"
+    },
+    {
+      "title": "Płaca minimalna w 2027 roku. Sprawdź, ile pieniędzy zostanie w portfelu",
+      "snippet": "Od stycznia 2027 roku wzrośnie minimalne wynagrodzenie. Po odliczeniu składek i podatku na konto pracownika trafi jednak znacznie mniej niż wynosi stawka brutto. Ile wyniesie najniższa krajowa na rękę i o ile wzrośnie w porównaniu z 2026 rokiem?",
+      "link": "https://biznes.interia.pl/finanse/news-minimalna-krajowa-w-2027-roku-tyle-zostanie-na-koncie-pracow,nId,23577616",
+      "source_name": "Interia Biznes",
+      "lang": "pl",
+      "title_pl": "Płaca minimalna w 2027 roku. Sprawdź, ile pieniędzy zostanie w portfelu"
     },
     {
       "title": "Oddajesz ubrania do kontenera? Nie zawsze trafią do potrzebujących",
@@ -469,148 +477,124 @@
       "title_pl": "Polskie firmy na celowniku rządu Holandii. Koniec luki w prawie pracy"
     },
     {
-      "title": "Zimowe opony nie są wymagane. Policjant może jednak wystawić mandat",
-      "snippet": "Wraz z pierwszymi przymrozkami wraca temat wymiany opon na zimowe. Część kierowców nadal jeździ na letnich i zastanawia się, czy grozi za to mandat. Co mówią przepisy i w jakich sytuacjach policja może ukarać kierowcę?",
-      "link": "https://biznes.interia.pl/finanse/news-brak-zimowych-opon-i-mandat-przepisy-mowia-jasno,nId,23577539",
-      "source_name": "Interia Biznes",
-      "lang": "pl",
-      "title_pl": "Zimowe opony nie są wymagane. Policjant może jednak wystawić mandat"
-    },
-    {
-      "title": "Butelkomaty w Polsce. Kto dostaje kaucję, gdy nie oddam butelki?",
-      "snippet": "Nieodebrana kaucja za butelkę to dla wielu konsumentów zagadka. Okazuje się, że pieniądze za nieoddane butelki mają konkretne przeznaczenie. Nie zasilają portfeli sprzedawców, a utrzymują sprawność całego systemu. Co to znaczy?",
-      "link": "https://biznes.interia.pl/finanse/news-kto-dostaje-kaucje-gdy-nie-oddam-butelki-pieniadze-nie-przep,nId,23576395",
-      "source_name": "Interia Biznes",
-      "lang": "pl",
-      "title_pl": "Butelkomaty w Polsce. Kto dostaje kaucję, gdy nie oddam butelki?"
-    },
-    {
-      "title": "Mniej ofert sezonowych, ale stawki rosną. Mikołaj zarobi nawet 450 zł",
-      "snippet": "Przed świętami można dorobić w handlu, gastronomii i logistyce, ale sezonowych ofert jest mniej niż rok temu. Zmienia się też rynek: sklepy ograniczają rekrutację, a więcej pracowników potrzebują magazyny i firmy transportowe. Najwyższe stawki czekają na Mikołajów - wynoszą nawet 450 zł brutto za godzinę.",
-      "link": "https://biznes.interia.pl/finanse/news-nawet-450-zl-za-godzine-przed-swietami-w-tej-pracy-placa-naj,nId,23580038",
-      "source_name": "Interia Biznes",
-      "lang": "pl",
-      "title_pl": "Mniej ofert sezonowych, ale stawki rosną. Mikołaj zarobi nawet 450 zł"
-    },
-    {
-      "title": "Ukryte oblicze państwa dobrobytu. Miliony złotych w ulgach i preferencjach",
-      "snippet": "Jest nowy \"paper\" Michała Brzezińskiego i Leszka Morawskiego pod tytułem \"Ukryte państwo dobrobytu. Kto korzysta z ulg i preferencji w podatkach i składkach.\" Autorzy, nieukrywający swojej tęsknoty za sprawiedliwością społeczną, dali wiele argumentów obrońcom wolności, równości wobec prawa. Dziękuję.",
-      "link": "https://biznes.interia.pl/felietony/news-felieton-gwiazdowskiego-ukryte-panstwo-dobrobytu-podatkowe-p,nId,23579860",
-      "source_name": "Interia Biznes",
-      "lang": "pl",
-      "title_pl": "Ukryte oblicze państwa dobrobytu. Miliony złotych w ulgach i preferencjach"
-    },
-    {
-      "title": "Linie lotnicze NORSE ogłosiły upadłość. Jeszcze wczoraj szukały inwestora",
-      "snippet": "Tanie norweskie linie lotnicze NORSE ogłosiły w piątek 27 listopada upadłość, firma popadła w kłopoty finansowe m.in. ze względu na kryzys na rynku paliwa lotniczego. Dzień przed ogłoszeniem upadłości firma odwołała loty i ogłosiła poszukiwanie inwestorów.",
-      "link": "https://biznes.interia.pl/gospodarka/news-tanie-norweskie-linie-lotnicze-oglosily-upadlosc-wczoraj-odw,nId,23580421",
-      "source_name": "Interia Biznes",
-      "lang": "pl",
-      "title_pl": "Linie lotnicze NORSE ogłosiły upadłość. Jeszcze wczoraj szukały inwestora"
-    },
-    {
-      "title": "Prezydent rozbudził emocje. Ekonomiści: Efektywne obciążenie PIT wzrośnie",
-      "snippet": "Prezydent Karol Nawrocki zawetował ustawę zmieniającą skalę PIT, rozbudzając emocje komentujących ekspertów. Do krytykujących decyzję prezydenta polityków (m.in. szefa resortu finansów Andrzeja Domańskiego) dołączyło wielu ekonomistów. \"W 2027 r. efektywne obciążenie PIT wzrośnie, więcej podatników wpadnie w wyższy próg\" - jednoznacznie komentują eksperci ING Banku Śląskiego.",
-      "link": "https://biznes.interia.pl/podatki/news-prezydent-rozpalil-emocje-ekonomisci-efektywne-obciazenie-pi,nId,23580412",
-      "source_name": "Interia Biznes",
-      "lang": "pl",
-      "title_pl": "Prezydent rozbudził emocje. Ekonomiści: Efektywne obciążenie PIT wzrośnie"
-    },
-    {
-      "title": "PKP Cargo notuje trzynastokrotnie wyższą stratę niż w ubiegłym roku",
-      "snippet": "PKP Cargo po trzech kwartałach 2026 roku zanotowało 137,1 mln zł straty netto. To ponad dziesięciokrotnie większa strata niż w analogicznym okresie ubiegłego roku, gdy wyniosła 10,4 mln zł. Według zarządcy masy sanacyjnej sytuacja jest skutkiem wydarzeń o \"charakterze księgowym\".",
-      "link": "https://biznes.interia.pl/gospodarka/news-pkp-cargo-z-milionowymi-stratami-ponad-trzynascie-razy-wyzsz,nId,23580408",
-      "source_name": "Interia Biznes",
-      "lang": "pl",
-      "title_pl": "PKP Cargo notuje trzynastokrotnie wyższą stratę niż w ubiegłym roku"
-    },
-    {
-      "title": "Polskie miasto pokonało rywali z całej Europy. Zdobyło prestiżowy tytuł",
-      "snippet": "Polskie miasto wygrało prestiżowy tytuł Europejskiej Stolicy Młodzieży na 2029 rok. W finałowej rywalizacji Kielce pokonały konkurentów z całej Europy, a sukces ten ma stać się impulsem do głębokich zmian wizerunkowych miasta.",
-      "link": "https://biznes.interia.pl/polityka/news-polskie-miasto-pokonalo-rywali-z-calej-europy-zdobylo-presti,nId,23579835",
-      "source_name": "Interia Biznes",
-      "lang": "pl",
-      "title_pl": "Polskie miasto pokonało rywali z całej Europy. Zdobyło prestiżowy tytuł"
-    },
-    {
-      "title": "Sąsiad Polski uchwalił przyszłoroczny budżet. Rekordowe wydatki na armię",
-      "snippet": "Po długich sporach Bundestag uchwalił federalny budżet na przyszły rok. Zwracają uwagę rekordowe (najwyższe od czasów zimnej wojny) wydatki na obronność.",
-      "link": "https://biznes.interia.pl/gospodarka/news-sasiad-polski-uchwalil-przyszloroczny-budzet-rekordowe-wydat,nId,23580374",
-      "source_name": "Interia Biznes",
-      "lang": "pl",
-      "title_pl": "Sąsiad Polski uchwalił przyszłoroczny budżet. Rekordowe wydatki na armię"
-    },
-    {
-      "title": "Sondaż: Koalicji opłaca się wspólny start. Na te głosy partie mogą liczyć",
-      "snippet": "Gdyby obecny obóz rządzący wystawił w wyborach do Sejmu wspólny komitet, mógłby liczyć na ponad 41 proc. głosów i samodzielną większość. Z badania United Surveys (IBRiS) dla Wirtualnej Polski wynika, że w takim scenariuszu Prawo i Sprawiedliwość osiąga 15,4 proc. poparcia.",
-      "link": "https://biznes.interia.pl/polityka/news-sondaz-koalicji-oplaca-sie-wspolny-start-na-tyle-glosow-moga,nId,23580115",
-      "source_name": "Interia Biznes",
-      "lang": "pl",
-      "title_pl": "Sondaż: Koalicji opłaca się wspólny start. Na te głosy partie mogą liczyć"
-    },
-    {
-      "title": "Dramatyczny pożar w Karpaczu. Ogień objął cały budynek",
-      "snippet": "Do pożaru w Karpaczu doszło w piątek wieczorem. Z ogniem walczyło dziewięć zastępów straży pożarnej. Na czas akcji w centrum miasta służby odłączyły prąd.",
-      "link": "https://wiadomosci.onet.pl/wroclaw/dramatyczny-pozar-w-karpaczu-ogien-objal-caly-budynek/1lrfvet",
+      "title": "IMGW ostrzega przed silnym mrozem. Temperatura może spaść nawet do -17 st. C",
+      "snippet": "IMGW wydał ostrzeżenia przed silnym mrozem dla czterech województw oraz przed zamieciami śnieżnymi na południu kraju. Temperatura może spaść nawet do minus 17 st. C.",
+      "link": "https://wiadomosci.onet.pl/kraj/imgw-ostrzega-przed-silnym-mrozem-temperatura-moze-spasc-nawet-do-17-st-c/kcphheb",
       "source_name": "Onet",
       "lang": "pl",
-      "title_pl": "Dramatyczny pożar w Karpaczu. Ogień objął cały budynek"
+      "title_pl": "IMGW ostrzega przed silnym mrozem. Temperatura może spaść nawet do -17 st. C"
     },
     {
-      "title": "Wyścig z czasem generała Eisenkota. Jak Netanjahu może jeszcze odzyskać władzę w Izraelu",
-      "snippet": "Gadi Eisenkot dostał misję, która miała otworzyć nowy rozdział izraelskiej polityki. Zamiast szybkiego zwycięstwa od niemal trzech tygodni próbuje zbudować rząd. Ma większość w Knesecie, ale jest ona krucha, a jej częścią są arabskie ugrupowania, których udział w rządzie budzi ogromne emocje. Tymczasem jego zaplecze już przepycha ustawy odwracające część zmian z epoki Binjamina Netanjahu. Eisenkot ściga się jednak z czasem. Jeśli nie zdąży do 20 grudnia, inicjatywa może wrócić do Netanjahu.",
-      "link": "https://wiadomosci.onet.pl/tylko-w-onecie/eisenkot-ma-plan-na-izrael-ale-wladza-moze-jeszcze-wrocic-do-netanjahu/nn9y9g6",
+      "title": "Białoruś ma pomysł, jak naruszyć zaporę na granicy z Polską. \"Chytre posunięcie, musimy być czujni\"",
+      "snippet": "W walce z polską zaporą na granicy reżim w Mińsku wytacza ekologiczne działa. — Gdybyśmy białoruską propozycję potraktowali w dobrej wierze, to zaczęłyby się rozmowy, które mogłyby doprowadzić do rozrzedzenia naszej czujności i trwałości na wschodniej flance — mówi Onetowi gen. Stanisław Koziej, były szef Biura Bezpieczeństwa Narodowego.",
+      "link": "https://wiadomosci.onet.pl/kraj/bialorus-ma-plan-na-zapore-na-granicy-z-polska-chytre-posuniecie/q8p8hl8",
       "source_name": "Onet",
       "lang": "pl",
-      "title_pl": "Wyścig z czasem generała Eisenkota. Jak Netanjahu może jeszcze odzyskać władzę w Izraelu"
+      "title_pl": "Białoruś ma pomysł, jak naruszyć zaporę na granicy z Polską. \"Chytre posunięcie, musimy być czujni\""
     },
     {
-      "title": "Rosję widzą z okna. \"Gdy tu dorastasz, nikt nie mówi, że twój duży sąsiad jest wrogiem\"",
-      "snippet": "Wystarczy kilka minut spaceru, by zobaczyć rosyjską flagę, rzekę oddzielającą dwa państwa i kolejkę ciągnącą się w stronę przejścia. Dla przyjezdnych może to wyglądać jak granica przyszłego frontu. Dla mieszkańców Narwy to po prostu codzienność.",
-      "link": "https://wiadomosci.onet.pl/swiat/odwiedzilam-mala-rosje-w-ue-europa-robi-z-nas-sensacje/k1rg06c",
+      "title": "Lekarka: jeśli 50-latek utrzyma tych kilka wartości na niskim poziomie, może zyskać 10 lat zdrowego życia",
+      "snippet": "Po 50. roku życia zaczynamy odczuwać skutki starzenia. — Jednak sporo dolegliwości występujących w starszym wieku, takich jak zmęczenie czy gorszy słuch, często jest błędnie interpretowanych jako normalne objawy starzenia — mówi profesorka geriatrii Heike Bischoff-Ferrari. Lekarka wylicza całą listę takich, które powinny nas zaalarmować. Z kolei kardiolożka Ursula Mueller-Werdan wymienia czynniki, które stanowią fundament zdrowej drugiej połowy życia - części z nich można \"przypilnować\", robiąc ",
+      "link": "https://wiadomosci.onet.pl/nauka/geriatrka-gorszy-sluch-i-wolniejszy-chod-to-nie-sa-normalne-objawy-starzenia/w0jtped",
       "source_name": "Onet",
       "lang": "pl",
-      "title_pl": "Rosję widzą z okna. \"Gdy tu dorastasz, nikt nie mówi, że twój duży sąsiad jest wrogiem\""
+      "title_pl": "Lekarka: jeśli 50-latek utrzyma tych kilka wartości na niskim poziomie, może zyskać 10 lat zdrowego życia"
     },
     {
-      "title": "Zielona Góra - prognoza pogody w dniu 28.11.2026",
-      "snippet": "Zielona Góra. Jaka będzie pogoda w mieście? Czy w dniu 28.11.2026 przydadzą się nam parasole? Przedstawiamy najnowsze przewidywania meteorologów. Województwo lubuskie - jaka jest aktualna prognoza pogody?",
-      "link": "https://wiadomosci.onet.pl/lubuskie/zielona-gora-prognoza-pogody-w-dniu-28112026/ldq32nz",
+      "title": "Ruszyło śledztwo w sprawie samopodpalenia na Krakowskim Przedmieściu. Nowe informacje",
+      "snippet": "22-letni obywatel Ukrainy, który dokonał samopodpalenia w centrum Warszawy, jest studentem Politechniki Częstochowskiej i pasjonatem gier komputerowych — informuje \"Rzeczpospolita\". Prokuratura wszczęła w sprawie śledztwo pod kątem doprowadzenia osoby do samobójstwa.",
+      "link": "https://wiadomosci.onet.pl/warszawa/samopodpalenie-na-krakowskim-przedmiesciu-nowe-informacje-o-22-latku/vfll9yw",
       "source_name": "Onet",
       "lang": "pl",
-      "title_pl": "Zielona Góra - prognoza pogody w dniu 28.11.2026"
+      "title_pl": "Ruszyło śledztwo w sprawie samopodpalenia na Krakowskim Przedmieściu. Nowe informacje"
     },
     {
-      "title": "Toruń: jaka pogoda czeka nas 28.11.2026?",
-      "snippet": "Toruń. Jaka będzie pogoda w mieście? Czy w dniu 28.11.2026 przydadzą się nam parasole? Przedstawiamy najnowsze przewidywania meteorologów. Województwo kujawsko-pomorskie - jaka jest aktualna prognoza pogody?",
-      "link": "https://wiadomosci.onet.pl/kujawsko-pomorskie/torun-prognoza-pogody-w-dniu-28112026/260l5vf",
+      "title": "Przemoc domowa karmi się ciszą. Zmiana zaczyna się od nadziei",
+      "snippet": "— Bardzo często osoby doświadczające przemocy dzwonią w dużym lęku, a jednocześnie z wątpliwościami: czy nie przesadzam, czy to na pewno przemoc, czy ponoszę jakąś część odpowiedzialności, czy nie zwariowałam. Bo często jest im to wmawiane — opowiada w \"Tygodniku Przegląd\" psycholożka Paula Klemińska, wieloletnia konsultantka i koordynatorka Ogólnopolskiego Pogotowia dla Osób Doznających Przemocy Domowej Niebieska Linia, prowadzonego przez Stowarzyszenie Niebieska Linia.",
+      "link": "https://wiadomosci.onet.pl/kraj/przemoc-domowa-karmi-sie-cisza-zmiana-zaczyna-sie-od-nadziei/wz6h7yn",
       "source_name": "Onet",
       "lang": "pl",
-      "title_pl": "Toruń: jaka pogoda czeka nas 28.11.2026?"
+      "title_pl": "Przemoc domowa karmi się ciszą. Zmiana zaczyna się od nadziei"
     },
     {
-      "title": "Opole - jakiej pogody możemy się spodziewać 28.11.2026?",
-      "snippet": "Opole. Jaka pogoda będzie dziś w twoim mieście? Co przyniesie prognoza pogody w dniu 28.11.2026? Prezentujemy najnowsze przewidywania meteorologów. Prognoza pogody - województwo opolskie.",
-      "link": "https://wiadomosci.onet.pl/opole/opole-prognoza-pogody-w-dniu-28112026/4b4vdq6",
+      "title": "Na Pomorzu spłonął drewniany domek. Ranny został 45-latek i 1,5-roczne dziecko",
+      "snippet": "Do pożaru domku lotniskowego doszło w miejscowości Lutom (woj. pomorskie). Akcja gaśnicza została już zakończona. W ogniu poszkodowany został 45-letni mężczyzna i jego 1,5-roczne dziecko. Zostali oni przewiezieni do szpitala.",
+      "link": "https://wiadomosci.onet.pl/trojmiasto/pozar-drewnianego-domku-w-lutomiu-ranne-zostaly-dwie-osoby/dycbngj",
       "source_name": "Onet",
       "lang": "pl",
-      "title_pl": "Opole - jakiej pogody możemy się spodziewać 28.11.2026?"
+      "title_pl": "Na Pomorzu spłonął drewniany domek. Ranny został 45-latek i 1,5-roczne dziecko"
     },
     {
-      "title": "Lodowate powietrze nad Polską. Temperatura spadnie do -17 st. C",
-      "snippet": "Przed nami mroźna końcówka listopada. Choć wyż Manuel przyniesie w weekend liczne rozpogodzenia, jednocześnie sprowadzi do Polski lodowate powietrze znad Arktyki. Szczególnie dotkliwy będzie chłód nocami. Z prognozy IMGW wynika, że w nocy z niedzieli na poniedziałek temperatura w kotlinach karpackich spadnie nawet do -17 st. C.",
-      "link": "https://wiadomosci.wp.pl/lodowate-powietrze-nad-polska-temperatura-spadnie-do-17-st-c-7355790274078880a",
+      "title": "\"Łowca głów\" wróci do sądu. \"Znowu muszę to przepracować\"",
+      "snippet": "Były poznański \"łowca głów\", który od roku zabiega o powrót do policji, znów zasiądzie na ławie oskarżonych. Sąd Najwyższy skierował jego sprawę do ponownego rozpoznania. — Boli mnie to, że nic nie zrobiłem, a zaraz będzie trzeci rok, jak ponoszę konsekwencje pomówienia mnie przez bandytę. Nikt się tym nie przejmuje. A w tym wszystkim jestem ja, moja rodzina, moje życie. Naprawdę niewiele trzeba, żeby kogoś zniszczyć — mówi Onetowi Paweł.",
+      "link": "https://wiadomosci.onet.pl/poznan/ciag-dalszy-sprawy-bylego-lowcy-glow-machina-panstwa-nie-odpuszcza/sf1zccd",
+      "source_name": "Onet",
+      "lang": "pl",
+      "title_pl": "\"Łowca głów\" wróci do sądu. \"Znowu muszę to przepracować\""
+    },
+    {
+      "title": "Generał Carter: Putin może wkrótce przetestować NATO. Musimy stać się militarnym jeżozwierzem, zanim zaatakuje",
+      "snippet": "Aby zapobiec kryzysowi na wschodniej flance NATO, Europa musi stać się zbyt niebezpieczna, by ją zaatakować — jak pokryty kolcami jeżozwierz. Innym słowy, musi stworzyć potężny militarny pancerz, na którym Rosja połamie sobie zęby i pazury — komentuje brytyjski generał sir Nick Carter.",
+      "link": "https://wiadomosci.onet.pl/swiat/general-carter-putin-grozi-nato-musimy-szybko-przyjac-strategie-jezozwierza/xep7ny0",
+      "source_name": "Onet",
+      "lang": "pl",
+      "title_pl": "Generał Carter: Putin może wkrótce przetestować NATO. Musimy stać się militarnym jeżozwierzem, zanim zaatakuje"
+    },
+    {
+      "title": "Żory: policja odzyskała BMX-a mistrza świata Dawida Godzieka",
+      "snippet": "Dawid Godziek odzyskał skradziony rower BMX. Kolarz poinformował o tym w sobotę w mediach społecznościowych i podziękował policjantom z Żor za zatrzymanie sprawców oraz odzyskanie sprzętu.",
+      "link": "https://wiadomosci.wp.pl/zory-policja-odzyskala-bmx-a-mistrza-swiata-dawida-godzieka-7355904764205216a",
       "source_name": "WP Wiadomości",
       "lang": "pl",
-      "title_pl": "Lodowate powietrze nad Polską. Temperatura spadnie do -17 st. C"
+      "title_pl": "Żory: policja odzyskała BMX-a mistrza świata Dawida Godzieka"
     },
     {
-      "title": "Postrzelił ją zamachowiec z Krakowa. \"Przeżyłam, ale straciłam życie\"",
-      "snippet": "Kątem oka widzi, jak stojący obok mężczyzna pada na ziemię. Dostrzega samochód z opuszczoną szybą, zza której wydobywa się dym. Kierowcę widać bardzo dokładnie. Chyba wojskowy, bo ma ubranie moro. Twarz zasłonięta. Ale dlaczego trzyma karabin? Angelika już rozumie. Krzyczy: – Będzie strzelał!",
-      "link": "https://wiadomosci.wp.pl/krakow/postrzelil-ja-zamachowiec-z-krakowa-przezylam-ale-stracilam-zycie-7355510973024416a",
+      "title": "Zacharowa w absurdalnym oświadczeniu. Tak powiedziała o Łotwie",
+      "snippet": "– Obecne władze na Łotwie nie wykazują żadnej chęci normalizacji stosunków z Rosją; przeciwnie – konsekwentnie podążają drogą coraz większej eskalacji, posuwając się nawet do prowokowania otwartego konfliktu – stwierdziła rzeczniczka rosyjskiego MSZ Maria Zacharowa w kuriozalnym oświadczeniu, odnosząc się do potencjalnych planów Łotwy ws. przyjęcia \"deklaracji o derusyfikacji\".",
+      "link": "https://wiadomosci.wp.pl/zacharowa-w-absurdalnym-oswiadczeniu-tak-powiedziala-o-lotwie-7355906972502176a",
       "source_name": "WP Wiadomości",
       "lang": "pl",
-      "title_pl": "Postrzelił ją zamachowiec z Krakowa. \"Przeżyłam, ale straciłam życie\""
+      "title_pl": "Zacharowa w absurdalnym oświadczeniu. Tak powiedziała o Łotwie"
+    },
+    {
+      "title": "Pismo przyszło w dniu pogrzebu. Seniorzy czekają na medale od prezydenta",
+      "snippet": "Ponad 144 tys. seniorów czeka na decyzję w sprawie medali za długoletnie pożycie małżeńskie. W wielu przypadkach jubilaci zmarli przed przyznaniem odznaczenia. Rodziny i samorządowcy apelują o przyspieszenie procedury, która wcześniej trwała kilka tygodni, a obecnie może zajmować nawet dwa lata.",
+      "link": "https://wiadomosci.wp.pl/pismo-przyszlo-w-dniu-pogrzebu-seniorzy-czekaja-na-medale-od-prezydenta-7355892197165216a",
+      "source_name": "WP Wiadomości",
+      "lang": "pl",
+      "title_pl": "Pismo przyszło w dniu pogrzebu. Seniorzy czekają na medale od prezydenta"
+    },
+    {
+      "title": "Gang fałszywych Mikołajów i Grincha. Jarmark ostrzega przed naciągaczami: \"Oni nie są od nas\"",
+      "snippet": "Organizatorzy Jarmarku Warszawskiego ostrzegają przed przebierańcami, którzy kręcą się w okolicy świątecznych stoisk i nagabują odwiedzających. Kilku Mikołajów oferuje wspólne zdjęcia, a następnie domaga się za nie pieniędzy. Problem w tym, że nie są zatrudnieni przez organizatorów. – Nie są to w żaden sposób autoryzowane przez nas osoby – tłumaczy WP współorganizatorka wydarzenia.",
+      "link": "https://wiadomosci.wp.pl/warszawa/gang-falszywych-mikolajow-i-grincha-jarmark-ostrzega-przed-naciagaczami-oni-nie-sa-od-nas-7355163557181536a",
+      "source_name": "WP Wiadomości",
+      "lang": "pl",
+      "title_pl": "Gang fałszywych Mikołajów i Grincha. Jarmark ostrzega przed naciągaczami: \"Oni nie są od nas\""
+    },
+    {
+      "title": "Awantura o trasę Marszu Kobiet. Lempart pisze do Trzaskowskiego",
+      "snippet": "Ogólnopolski Strajk Kobiet zorganizował w sobotę marsz spod Sejmu pod Pałac Prezydencki. Organizacja twierdzi, że warszawski ratusz i to utrudniał. Zmienił trasę demonstracji tak, aby w pobliżu Przychodni Abotak mogły pojawić się zgromadzenia środowisk antyaborcyjnych związanych z Kają Godek.",
+      "link": "https://wiadomosci.wp.pl/awantura-o-trase-marszu-kobiet-lempart-pisze-do-trzaskowskiego-7355896433416352a",
+      "source_name": "WP Wiadomości",
+      "lang": "pl",
+      "title_pl": "Awantura o trasę Marszu Kobiet. Lempart pisze do Trzaskowskiego"
+    },
+    {
+      "title": "Południe Polski w śniegu. Kiedy prognozują kolejne opady?",
+      "snippet": "Po opadach śniegu, które w piątek zaskoczyły wielu mieszkańców południa Polski, są kolejne prognozy dotyczące opadów w najbliższych dniach. Wynika z nich, że jeszcze w ten weekend opady śniegu będą nam towarzyszyć, potem wrócą dopiero pod koniec tygodnia.",
+      "link": "https://wiadomosci.wp.pl/poludnie-polski-w-sniegu-kiedy-prognozuja-kolejne-opady-7355895870867616a",
+      "source_name": "WP Wiadomości",
+      "lang": "pl",
+      "title_pl": "Południe Polski w śniegu. Kiedy prognozują kolejne opady?"
+    },
+    {
+      "title": "14 osób zginęło na łodzi płynącej na Wyspy Kanaryjskie",
+      "snippet": "Czternaście osób zmarło na drewnianej łodzi, która dryfowała ok. 70 km na południe od wyspy El Hierro. Jednostką płynęła prawie setka migrantów. Ocalali spędzili na morzu 10 dni. Przyczyną śmierci był brak wody pitnej.",
+      "link": "https://wiadomosci.wp.pl/lodz/14-osob-zginelo-na-lodzi-plynacej-na-wyspy-kanaryjskie-7355878466705568a",
+      "source_name": "WP Wiadomości",
+      "lang": "pl",
+      "title_pl": "14 osób zginęło na łodzi płynącej na Wyspy Kanaryjskie"
     }
   ]
 }
