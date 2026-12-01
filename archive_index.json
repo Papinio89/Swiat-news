@@ -1,5 +1,12 @@
 [
   {
+    "key": "2026_12",
+    "label": "Grudzień 2026",
+    "file": "archive_2026_12.json",
+    "year": 2026,
+    "month": 12
+  },
+  {
     "key": "2026_11",
     "label": "Listopad 2026",
     "file": "archive_2026_11.json",
